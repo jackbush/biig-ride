@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "tots-nz",
+    "name": "Top of the South (TOTS)",
+    "region": "Nelson, Marlborough & North Canterbury",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Hanmer Springs",
+      "lat": -42.5226,
+      "lon": 172.8299
+    },
+    "distanceKm": 1107,
+    "climbM": 17580,
+    "highPointM": 1375,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 20,
+        "note": "Full loop as published, about three weeks. 75% unpaved, 15% singletrack."
+      },
+      {
+        "mode": "bikepack",
+        "days": 3,
+        "note": "Pick one section and ride it as a short trip from the car (see logistics)."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 20,
+    "load": 5,
+    "bucket": 4,
+    "source": "trello",
+    "booking": {
+      "required": true,
+      "note": "Heaphy huts/campsites must be booked, but the Heaphy is closed to bikes in summer anyway. Queen Charlotte needs a boat to Ship Cove and a land-access pass (about $25). Rainbow Road takes a $5 per bike fee to the station. Mapua ferry about $8."
+    },
+    "summary": "Three-week bikepacking loop round the top of the South Island from Hanmer Springs, linking Molesworth, the Sounds, Nelson, Golden Bay, the Heaphy, Denniston and Rainbow Road. Too long for this trip whole, but it's the best map of what's rideable up there.",
+    "highlights": [
+      "Molesworth Muster Route and Acheron Accommodation House",
+      "Port Underwood Road and Queen Charlotte Track",
+      "Takaka Hill, Canaan Downs and the Rameka Track",
+      "Denniston Plateau",
+      "Rainbow Road and the St James Cycle Trail back to Hanmer"
+    ],
+    "history": "A lot of the route comes from the Kiwi Brevet and Tour Aotearoa, both put together by the Kennett brothers; the Brevet is now run by Scott and Jo Emmens. The Rameka Track in Golden Bay is an old pack track that locals reopened with the Kennetts' help.",
+    "logistics": "Starts and ends at Hanmer Springs (Hanmer Connection shuttle from Christchurch) or Picton (ferry from Wellington). Sections that work as their own trips: Hanmer to Blenheim via Molesworth and Taylor Pass; Blenheim to Picton on Port Underwood Road; Queen Charlotte Track (boat to Ship Cove); Pelorus Bridge to Nelson over the Maungatapu; Great Taste Trail Nelson to Motueka; Takaka Hill to Canaan Downs then the Rameka; Heaphy Track; Denniston Plateau; Murchison to St Arnaud on the Braeburn and Porika tracks; Rainbow Road and St James back to Hanmer. Water is everywhere, one filter bottle is plenty. Longest stretch without shops is Takaka to Karamea (last shop at Bainham). DOC campsites about $8 a night, holiday parks $15-20. No camping within 500 m of Great Walks or on the farm sections of Queen Charlotte. Molesworth: 70 km bit only open 7am-7pm, no camping. Hut passes $5 from DOC.",
+    "hazards": "Floods, slips and road closures are common. The Mackley River on Denniston is unsafe when up, including the day after rain. Narrow, busy highway between Havelock and Pelorus Bridge and between Denniston and Murchison (ride before 9am). Strong sun. Sandflies, worst at Lake Rotoroa.",
+    "season": "The published loop is meant for 1 May to 30 November because bikes are only allowed on the Heaphy then. In Dec-Feb swap the Heaphy for a road link (Takaka round to Murchison on the highways) or skip that side. Queen Charlotte Ship Cove to Camp Bay is closed to bikes 1 Dec to 28 Feb, so get dropped at Camp Bay. Molesworth Road is open Labour weekend to Easter; Rainbow Road opens 26 Dec.",
+    "links": [
+      {
+        "label": "bikepacking.com route",
+        "url": "https://bikepacking.com/routes/tots-nz/"
+      },
+      {
+        "label": "RideWithGPS route",
+        "url": "https://ridewithgps.com/routes/31704591"
+      }
+    ],
+    "track": {
+      "type": "file",
+      "path": "data/tracks-raw/tots-nz.gpx"
+    }
+  },
+  {
+    "id": "hopkins-valley-overnighter",
+    "name": "Hopkins Valley Overnighter",
+    "region": "Lake Ohau / Mackenzie",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Hopkins Valley road-end car park",
+      "lat": -44.0939,
+      "lon": 169.8453
+    },
+    "distanceKm": 66,
+    "climbM": 712,
+    "highPointM": 1024,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Up the valley on 4WD tracks and riverbed, camp or hut, ride back down."
+      },
+      {
+        "mode": "hike",
+        "days": 3,
+        "note": "Classic hut tramp up the Hopkins; walking track on the true right bank."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Long out-and-back to Red or Elcho hut."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 2,
+    "load": 3,
+    "bucket": 3,
+    "source": "trello",
+    "booking": {
+      "required": false,
+      "note": "Huts are first come, first served. Elcho is an NZ Alpine Club hut; the rest are DOC."
+    },
+    "summary": "Two-day ride up a big braided valley at the head of Lake Ohau, on grassy 4WD track and shingle, with a string of old huts and endless spots to pitch a tent.",
+    "highlights": [
+      "Red Hut, built 1916 and restored 2003",
+      "Southern Alps views up the valley",
+      "Swims in cold river water",
+      "NZ falcons and very dark skies"
+    ],
+    "history": "High-country sheep station land; the huts were built for musterers and deer cullers. Red Hut dates from 1916.",
+    "logistics": "Gravel road to the car park is fine in any car. 100% unpaved. Huts on the way: Monument (6 bunks), Red (12, water tank), Elcho (12, NZAC), Cullers (4), Dodger (4, tank), Erceg (4, basic, tank). Plenty of water but sheep graze the flats, so take it from small side streams and treat it. Past Elcho Stream the track gets faint and there's more pushing; turn round there if you like.",
+    "hazards": "Lots of river crossings that go up fast after rain and can stop you getting out. Check the forecast and keep dry clothes in a bag. There's a walking route on the true right as a bail-out.",
+    "season": "Spring to autumn. Dec-Feb is ideal but nor'west storms off the Alps can flood the river quickly.",
+    "links": [
+      {
+        "label": "bikepacking.com route",
+        "url": "https://bikepacking.com/routes/hopkins-valley-overnighter/"
+      }
+    ],
+    "track": {
+      "type": "file",
+      "path": "data/tracks-raw/hopkins-valley-overnighter.gpx"
+    }
+  },
+  {
+    "id": "st-bathans-traverse",
+    "name": "St Bathans Traverse",
+    "region": "Central Otago (Oteake)",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Homestead Campsite, Oteake Conservation Area",
+      "lat": -44.7757,
+      "lon": 169.8902
+    },
+    "distanceKm": 55,
+    "climbM": 1725,
+    "highPointM": 2082,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Overnighter with a camp at Hidden Lake. Compulsory hike-a-bike on the descent."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Works as a tramp over the St Bathans Range."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 2,
+    "load": 4,
+    "bucket": 4,
+    "source": "trello",
+    "booking": {
+      "required": false,
+      "note": "Homestead Campsite is free and unmanned (toilets and water)."
+    },
+    "summary": "Hard overnight loop from the Oteake valley over the St Bathans Range, up past 2,000 m on 4WD tracks and scree, with a camp by Hidden Lake. Rated 7/10 by bikepacking.com, 10/10 for climbing.",
+    "highlights": [
+      "Omarama Saddle views across to Aoraki/Mt Cook",
+      "Swim and camp at Hidden Lake",
+      "Ridge riding above 2,000 m near Mt St Bathans",
+      "Tea at the Vulcan Hotel in St Bathans after"
+    ],
+    "history": "Starts at an old high-country farm settlement in the Oteake valley, now public conservation land on Ngāi Tahu whenua. St Bathans village nearby was a gold-mining town.",
+    "logistics": "Gravel road to the campsite, fine for most cars in normal conditions. 100% unpaved, 20% singletrack, partly on unmapped track. Top Hut (about 1,000 m) on day one; Boundary Creek Hut on one of the descent options. Water at the start (boil it) and at Hidden Lake, then nothing for most of day two, so carry plenty. Use NZ Topo50; ring DOC Alexandra about snow before going.",
+    "hazards": "Remote, no food after the start, patchy signal, fast weather changes; take a satellite messenger. Day two needs careful navigation. Steep scree, hike-a-bike, and a hot exposed ridge with no water.",
+    "season": "Rideable late Oct/Nov to June; safest late Nov to late May. Snow possible up high even in summer. Central Otago gets very hot in Jan-Feb, so start early on day two.",
+    "links": [
+      {
+        "label": "bikepacking.com route",
+        "url": "https://bikepacking.com/routes/st-bathans-traverse/"
+      }
+    ],
+    "track": {
+      "type": "file",
+      "path": "data/tracks-raw/st-bathans-traverse.gpx"
+    }
+  },
+  {
+    "id": "no-8-wired",
+    "name": "No. 8 Wired",
+    "region": "Wairarapa",
+    "island": "north",
+    "shape": "loop",
+    "start": {
+      "name": "Greytown",
+      "lat": -41.0807,
+      "lon": 175.46
+    },
+    "distanceKm": 241,
+    "climbM": 4406,
+    "highPointM": 748,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 4,
+        "note": "Figure-of-eight from Greytown through Aorangi Forest Park and round Cape Palliser. 60% unpaved, 20% singletrack."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 4,
+    "load": 4,
+    "bucket": 3,
+    "source": "trello",
+    "booking": {
+      "required": true,
+      "note": "Ring Ngapotiki Station for permission to cross their land (+64 6 379 7838). Te Kopi Homestead (DOC) must be booked on doc.govt.nz if you want a roof."
+    },
+    "summary": "Three to four days of gravel, farm track and forest singletrack round the bottom of the Wairarapa, through the Aorangi Range to the Cape Palliser seals and back via Martinborough.",
+    "highlights": [
+      "Crossing the Aorangi Forest Park",
+      "Putangirua Pinnacles",
+      "Cape Palliser lighthouse (250 steps) and the fur seal colony",
+      "Martinborough wineries and brewery on the way home"
+    ],
+    "history": "Made by Matt Dewes and Nils van der Heide for the ROUT3 route challenge, where it came second.",
+    "logistics": "Starts and ends in Greytown. Camp at Putangirua Pinnacles campsite (800 m from Te Kopi), along the coast, or at Ngawi; beds in Ngawi, Greytown and Martinborough. Sutherlands Hut is 200 m off route and very basic. Water from rivers, streams, country schools and pubs; treat anything near farms. Lots of gates, some locked, so you'll lift the bike over. There's a bypass round Aorangi that rejoins at the Pinnacles if the weather's bad.",
+    "hazards": "Aorangi is remote with no signal and takes at least five hours. Steep rocky bits after Sutherlands are unrideable. Hunters and 4x4s in the forest. River crossings mostly ankle-deep. The coast is wide open to southerlies.",
+    "season": "October to March. Summer is fine, but a southerly can turn the coast cold and wet in an hour.",
+    "links": [
+      {
+        "label": "bikepacking.com route",
+        "url": "https://bikepacking.com/routes/no-8-wired/"
+      }
+    ],
+    "track": {
+      "type": "file",
+      "path": "data/tracks-raw/no-8-wired.gpx"
+    }
+  },
+  {
+    "id": "paparoa-track",
+    "name": "Paparoa Track & Pike29 Memorial Track",
+    "region": "West Coast (Paparoa National Park)",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Smoke-ho car park, Blackball",
+      "lat": -42.3361,
+      "lon": 171.398
+    },
+    "end": {
+      "name": "Waikori Road car park, Punakaiki",
+      "lat": -42.1263,
+      "lon": 171.3453
+    },
+    "distanceKm": 56,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 2,
+        "note": "Great Walk open to bikes. One night in a hut, 10-14 hours riding in all. Bikes exit down the Punakaiki valley to Waikori Road."
+      },
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Fit riders do it in a day, 6-8 hours."
+      },
+      {
+        "mode": "hike",
+        "days": 3,
+        "note": "55 km over three days, two hut nights."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Long single-day run, no booking needed for day trips."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 2,
+    "load": 4,
+    "bucket": 5,
+    "source": "trello",
+    "booking": {
+      "required": true,
+      "note": "All three huts must be booked through DOC; no camping on the track. Oct-Apr international adult rates: Ces Clark $76, Moonlight Tops $117, Pororari $92 a night. Bookings for 2026/27 are open. No source says how fast summer fills, so book as soon as the dates are fixed. Day trips are free."
+    },
+    "summary": "The only Great Walk built for bikes as well as walkers: up the old Croesus miners' track from Blackball, along the Paparoa tops, and down through limestone gorges to Punakaiki. Wide, well graded track with big views out to the Tasman.",
+    "highlights": [
+      "Ridge riding along the Paparoa Range tops",
+      "Moonlight Tops Hut",
+      "Pike29 Memorial Track side trip",
+      "Limestone gorge and nīkau palms down the Punakaiki valley",
+      "Pancake Rocks at the finish"
+    ],
+    "history": "On 19 November 2010 an explosion at Pike River Mine killed 29 men. The track was built as their memorial, with the families, DOC and Ngāti Waewae. The first section follows the Croesus Track, built between 1881 and 1899 to reach the gold workings.",
+    "logistics": "Smoke-ho car park is at the end of Blackball Road, 8 km past Blackball; small, day use, no camping. Leave the car at your accommodation and use a shuttle (Buller Adventures or Punakaiki Motor Camp run them; West Coast Tourism lists others). Huts have bunks, mattresses, heating, gas cookers, water and toilets; bring food and a pot. Hut passes only work at Ces Clark and you have to claim the refund by email. No e-bikes, no night riding. The Croesus Knob side route isn't for bikes. DOC grades it Advanced (4); most riders think it's a 3 apart from the rough Croesus climb, which a lot of people push.",
+    "hazards": "About 6,000 mm of rain a year. Snow, ice, fog and gales can hit the tops any month. Slips and rockfall after heavy rain; the Pororari valley can flood, don't go between Pororari Hut and Punakaiki then. Ongaonga (tree nettle) in the Pororari valley, don't touch. No signal most of the way. Car break-ins reported at all three car parks.",
+    "season": "Open all summer. Peak hut prices Oct-Apr. Expect sandflies at the Punakaiki end and cold wind on the tops even in January.",
+    "links": [
+      {
+        "label": "DOC Paparoa Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/paparoa-track/"
+      },
+      {
+        "label": "MTB Trails Trust notes",
+        "url": "https://www.mtbtrailstrust.org.nz/Rides/LongRideshtml/Paparoa-Track"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 13086781
+    }
+  },
+  {
+    "id": "wakamarina-track",
+    "name": "Wakamarina Track",
+    "region": "Marlborough (Mt Richmond Forest Park)",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Kiwi Road car park (Blenheim side)",
+      "lat": -41.4772,
+      "lon": 173.647
+    },
+    "end": {
+      "name": "Butchers Flat, Wakamarina Valley",
+      "lat": -41.3769,
+      "lon": 173.5951
+    },
+    "distanceKm": 45,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Classic backcountry crossing of the Richmond Range, grade 3-5. Can split it with a night at Devil's Creek Hut."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Easy weekend tramp with a night at Devil's Creek Hut."
+      },
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "No shuttle: out-and-back from Butchers Flat to Devil's Creek Hut, mostly grade 3."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 4,
+    "bucket": 3,
+    "source": "trello",
+    "booking": {
+      "required": false,
+      "note": "Huts are first come, first served. Shuttles need booking ahead."
+    },
+    "summary": "Big one-day ride over the Richmond Range from the Wairau to the Wakamarina: a long climb, a push to the top, rooty ridge, then about 800 m of switchbacks down into an old gold valley.",
+    "highlights": [
+      "Fosters Clearing and the ridge top",
+      "800 m switchback descent to the Wakamarina",
+      "Devil's Creek Hut on a river terrace",
+      "Doom Creek loop along an old water race"
+    ],
+    "history": "Gold was found in the Wakamarina in 1860 and the field boomed in 1864, with about 2,800 miners between Doom Creek and Canvastown by July that year. It was over by early 1865. Most of the river is still pegged for claims. The Doom Track follows a water race built for the Golden Bar quartz battery.",
+    "logistics": "Ride it Blenheim side to Havelock side. Start: off SH6 6 km north of Renwick onto Northbank Road. DOC says Kiwi Road via Onamalutu is walkers and bikes only; 4WDs can get in via Bartletts Road/Bartletts Creek Road (the MTB Trails Trust start), so check the track status for which is open. End: Butchers Flat, then Wakamarina Road to Canvastown on SH6 (9 km west of Havelock); the road has two steep fords near the campsite. Shuttles: Blue Moon in Havelock (03 574 2212) or Helibike Nelson. Huts: Fosters (short side track on the ridge) and Devil's Creek (about halfway). The mapped line covers the main track only, not the last stretch into Butchers Flat.",
+    "hazards": "Steep, rough sections between Devil's Creek Hut and Fosters Clearing. Doom Track creeks are unbridged and knee deep; stay off after rain. Old mine shafts in the bush. Don't ride it wet. Storm damage often closes Marlborough roads, check before going.",
+    "season": "Open all year. Pick a dry spell; summer is the time to do it.",
+    "links": [
+      {
+        "label": "DOC Wakamarina Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/mount-richmond-forest-park/things-to-do/tracks/wakamarina-track/"
+      },
+      {
+        "label": "MTB Trails Trust notes",
+        "url": "https://www.mtbtrailstrust.org.nz/wakamarina-track"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        396845825,
+        396852536,
+        316001900
+      ]
+    }
+  },
+  {
+    "id": "nydia-track",
+    "name": "Nydia Track",
+    "region": "Marlborough Sounds (Pelorus)",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Duncan Bay road end",
+      "lat": -41.1146,
+      "lon": 173.7655
+    },
+    "end": {
+      "name": "Kaiuma Bay Road end",
+      "lat": -41.2348,
+      "lon": 173.7908
+    },
+    "distanceKm": 24.6,
+    "climbM": 1294,
+    "highPointM": 397,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Technical grade 4+, 4-7 hours. Ride Duncan Bay to Kaiuma."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Popular two-day walk with a night at Nydia Bay."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Good point-to-point trail run."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 3,
+    "bucket": 3,
+    "source": "trello",
+    "booking": {
+      "required": false,
+      "note": "Nydia Lodge takes overnight bookings and can carry gear. Book the shuttle ahead."
+    },
+    "summary": "Rooty, technical bush singletrack over two saddles between Tennyson Inlet and Pelorus Sound, dropping to Nydia Bay in the middle.",
+    "highlights": [
+      "Nydia Saddle and Kaiuma Saddle",
+      "Lunch or a swim at Nydia Bay",
+      "Rock gardens and roots in old forest"
+    ],
+    "history": "Old benched bridle track through the Sounds; a tramway line ran round Nydia Bay. Trail notes don't go further than that.",
+    "logistics": "Turn off SH6 about 1 km north of Rai Valley towards Tennyson Inlet and Opouri Saddle. The MTB Trails Trust start is a grade 4 bridle track from Opouri Saddle down to Duncan Bay; you can also drive to the Duncan Bay road end. The finish is Kaiuma Bay Road, 16 km out to SH6 and about 3 km more to Havelock. Blue Moon in Havelock runs shuttles. Option without a shuttle: out-and-back Duncan Bay to Nydia Bay. Nydia Campsite (DOC) at Nydia Bay. Dogs allowed.",
+    "hazards": "Remote, so be self-sufficient. Roots and rock are lethal in the wet; leave it for a dry spell. Some old benching is overgrown.",
+    "season": "No summer bike ban that I could find. Busy with walkers over Christmas and New Year.",
+    "links": [
+      {
+        "label": "MTB Trails Trust notes",
+        "url": "https://www.mtbtrailstrust.org.nz/Nydia-Track"
+      },
+      {
+        "label": "Open Trails",
+        "url": "https://www.opentrails.co.nz/trails/nydia-track"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        457625997,
+        457625998,
+        346646195,
+        457625996,
+        391850697
+      ]
+    }
+  },
+  {
+    "id": "maitland-ridge",
+    "name": "Maitland Ridge & Red Hills loop",
+    "region": "St Arnaud / Upper Wairau",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Red Hills car park (Upper Six Mile), SH63",
+      "lat": -41.7684,
+      "lon": 172.9573
+    },
+    "distanceKm": 22.5,
+    "climbM": null,
+    "highPointM": 1202,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "4-6 hours. Climb Wots up Doc, ride Maitland Ridge, drop to Red Hills Hut, back to the car."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 3,
+    "bucket": 3,
+    "source": "trello",
+    "booking": {
+      "required": false,
+      "note": "None. Red Hills Hut is a DOC hut, first come first served."
+    },
+    "summary": "Narrow, technical tops loop near St Arnaud: about 11 km of climbing on Wots up Doc, then a rocky ridge past 1,200 m and a descent to Red Hills Hut.",
+    "highlights": [
+      "Open ridge riding over 1,000 m",
+      "Views into Nelson Lakes and the Wairau",
+      "Red Hills Hut (917 m)"
+    ],
+    "history": "Volunteers from the MTB Trails Trust built the uphill corners and marked the route. Part of the climb shares Te Araroa.",
+    "logistics": "Turn off SH6 past Belgrove towards Nelson Lakes, left at SH63, past the Rainbow skifield turnoff; car park is on the left about 100 m before a one-way bridge. Ride it in the described direction only. Orange DOC triangles mark the ridge. No reliable water until Red Hills Hut, so carry enough. There's a bypass round some techy climbs near the creek crossing at the end. Combine with the St Arnaud trails (Teetotal, Kaka, Big Bush) for a few days based in St Arnaud.",
+    "hazards": "High, remote and exposed; take warm clothes and spares. Steep technical descents. Give it 2-3 dry days first.",
+    "season": "Summer is the time. Hot and dry on the ridge in Jan-Feb; sandflies and wasps around St Arnaud.",
+    "links": [
+      {
+        "label": "MTB Trails Trust notes",
+        "url": "https://www.mtbtrailstrust.org.nz/Beebys-Red-Hills-Track"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        1228176562,
+        1228176559,
+        1228176560,
+        1228176561,
+        1228176565,
+        1228176566,
+        1228176567,
+        1135377713,
+        1135375221,
+        510691242,
+        615652999,
+        217176772,
+        1134821152,
+        1134821151
+      ]
+    }
+  },
+  {
+    "id": "dun-mountain-trail",
+    "name": "Dun Mountain Trail",
+    "region": "Nelson",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Brook Street, Nelson",
+      "lat": -41.2902,
+      "lon": 173.2925
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": 870,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Grade 3 loop from town, under 3 hours if you're fit."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Good long run from town on the old railway grade."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 3,
+    "source": "trello",
+    "booking": {
+      "required": false,
+      "note": "None."
+    },
+    "summary": "Ride out of Nelson up the old Dun Mountain railway grade to Coppermine Saddle, then a loose switchback descent into the Maitai and back to town. Easy to slot in on a Nelson day.",
+    "highlights": [
+      "Coppermine Saddle (870 m) and the mineral belt",
+      "Easy railway grade climb",
+      "Loose, steep switchbacks into the South Maitai",
+      "Codgers MTB Park and Wairoa Gorge nearby"
+    ],
+    "history": "The trail follows the Dun Mountain Railway, the country's first railway, a horse-drawn line built in the early 1860s to bring copper ore down from Dun Mountain.",
+    "logistics": "Up Brook Street, onto Codgers Trail just before Betsy Eyre Park, past the water treatment plant, straight on at the first junction. Railway grade to Third House, Junction Saddle and Coppermine. Down the South Maitai, cross the bridge, follow the 4WD road then the pipeline singletrack to Maitai Valley Road below Smiths Ford Bridge, then the Maitai track back to town. Creeks usually have water but don't count on it. The Brook 4WD climb is a steeper alternative. The page gives no total distance.",
+    "hazards": "Walkers on the trail. Coppermine is subalpine, cold and windy. Codgers can close after storms.",
+    "season": "Rideable most of the year. Fine for a hot summer day, start early.",
+    "links": [
+      {
+        "label": "MTB Trails Trust notes",
+        "url": "https://www.mtbtrailstrust.org.nz/Dun-Mountain-Trail"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 2751607
+    }
+  },
+  {
+    "id": "old-ghost-road",
+    "name": "Old Ghost Road",
+    "region": "West Coast (Buller)",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Lyell Campground, Upper Buller Gorge",
+      "lat": -41.7959,
+      "lon": 172.0498
+    },
+    "end": {
+      "name": "Seddonville trailhead (Rough and Tumble Lodge)",
+      "lat": -41.5531,
+      "lon": 172.0184
+    },
+    "distanceKm": 85,
+    "climbM": null,
+    "highPointM": 1200,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 3,
+        "note": "Grade 4 singletrack, 2-4 days. Ride south to north."
+      },
+      {
+        "mode": "hike",
+        "days": 5,
+        "note": "Trampers take longer than riders; the trust has a trampers page. Day count is a rough estimate, not from a source."
+      },
+      {
+        "mode": "run",
+        "days": 2,
+        "note": "Runners do it fast and light; day count is a rough estimate, not from a source."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 3,
+    "load": 5,
+    "bucket": 5,
+    "source": "suggested",
+    "booking": {
+      "required": true,
+      "note": "Lyell Saddle, Ghost Lake, Stern Valley and Specimen Point huts must be booked online ahead (bunk, summer sleepout or one tent site per hut). Goat Creek and Mokihinui Forks are DOC huts, not bookable. The booking provider had a security incident: ignore WhatsApp messages asking you to verify a booking."
+    },
+    "summary": "85 km of hand-built singletrack on an 1870s miners' road, from the Buller Gorge up to Ghost Lake at 1,200 m, along the Skyline ridge and down the Mokihinui. The best multi-day ride in the country.",
+    "highlights": [
+      "Ghost Lake Hut on the tops",
+      "Skyline Ridge",
+      "Stern Valley and the Boneyard",
+      "Suicide Slips and the Mokihinui Gorge",
+      "Four ghost-town sites along the way"
+    ],
+    "history": "Gold miners started a dray road up the Lyell in the 1870s but it was never finished. The Mokihinui-Lyell Backcountry Trust, mostly volunteers, rebuilt and extended it into a trail with DOC; it's now part of the NZ Cycle Trail.",
+    "logistics": "Start at Lyell Campground on SH6 in the Upper Buller Gorge, finish at Seddonville north of Westport. You need a car relocation or shuttle; the trail site doesn't list operators, so ask in Westport or Murchison. Stages: Lyell to Lyell Saddle Hut 18 km, 765 m up, 3-4 hours; Ghost Lake Hut about 30 km in; Ghost Lake to Stern Valley 13 km, about 800 m down, 2-3 hours; Stern Valley to Goat Creek 2-3 hours; Goat Creek to the Forks 1-2 hours; Forks to Specimen Point under an hour; Specimen Point to Seddonville 2-4 hours. Bookable huts have gas, pots and rain-fed water. 21 bridges on the main crossings.",
+    "hazards": "The first 4 km past Ghost Lake (km 30-34) is grade 4-5 and most people push some of it. Narrow track with drop-offs. Irishman's Creek at km 4 and Goat Creek ford can flood. Up to 8 hours on the bike a day.",
+    "season": "All sections open (checked Dec 2026). Summer is peak season; book huts early. Sleepouts only run Sept-May.",
+    "links": [
+      {
+        "label": "Old Ghost Road",
+        "url": "https://oldghostroad.org.nz/"
+      },
+      {
+        "label": "Info for cyclists",
+        "url": "https://oldghostroad.org.nz/info-for-cyclists/"
+      },
+      {
+        "label": "Trail status",
+        "url": "https://oldghostroad.org.nz/trail-status/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 3217215
+    }
+  },
+  {
+    "id": "craigieburn-mtb",
+    "name": "Craigieburn Forest Park trails",
+    "region": "Arthur's Pass / Castle Hill",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Craigieburn Valley road, off SH73",
+      "lat": -43.1471,
+      "lon": 171.7222
+    },
+    "distanceKm": 22,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Grade 3-4 loop: up the ski field road, down the Edge, over Lyndon Saddle and down the Luge."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Cass-Lagoon Saddle is a two-day tramp next door (part of Te Araroa)."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Good mountain running on the same trails."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 3,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "None."
+    },
+    "summary": "Beech forest singletrack under the Craigieburn ski fields, two hours from Christchurch. The Edge and the Luge are the famous bits; easy to pair with a night at Castle Hill or Cass.",
+    "highlights": [
+      "Craigieburn Edge Track",
+      "The Luge from Lyndon Saddle",
+      "Beech forest and alpine tussock",
+      "Castle Hill boulders on the way"
+    ],
+    "history": "The trails sit under two club ski fields, Craigieburn Valley and Broken River, in a forest park set up for soil and forest research.",
+    "logistics": "About 110 km from Christchurch on SH73. Craigieburn Valley ski field road leaves SH73 near the Craigieburn shelter; the Edge starts about 1.5 km up. Most riders ride up the road and descend the Edge (about an hour). The Luge links Craigieburn and Broken River valleys via Lyndon Saddle (DOC loop 8.8 km, grade 3, 1-3 hours). Intermediate riders can skip the Edge and start on Lyndon Saddle track about 3 km up the ski field road. Craigieburn shelter DOC campsite at the bottom. Cass-Lagoon Saddle: no source confirms bikes are allowed, so treat it as a tramp.",
+    "hazards": "Avalanche paths cross the tracks (May-Nov only). Wasps peak January to March. Hot in summer, carry water.",
+    "season": "Dec-April is the season DOC recommends. Busy on fine weekends.",
+    "links": [
+      {
+        "label": "DOC Craigieburn Edge Track",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/craigieburn-forest-park/things-to-do/tracks/craigieburn-edge-track"
+      },
+      {
+        "label": "DOC The Luge",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/craigieburn-forest-park/things-to-do/tracks/the-luge-track"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 8830856
+    }
+  },
+  {
+    "id": "hanmer-forest-mtb",
+    "name": "Hanmer Forest mountain biking",
+    "region": "Hanmer Springs",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Hanmer Springs town centre",
+      "lat": -42.5223,
+      "lon": 172.8292
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Over 30 km of cross-country trails in the forest; the Jacks Jollies loop is 25 km, 2-4 hours."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Plenty of forest walking tracks for runs."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 2,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "None for the trails. The hot pools take bookings but walk-ins usually work."
+    },
+    "summary": "Forest trail network right out of Hanmer, with the hot pools after. Handy for a day before or after Rainbow Road, Molesworth or the St James.",
+    "highlights": [
+      "Jacks Jollies loop over Jacks Pass",
+      "Dog Stream and Mach 1 (intermediate)",
+      "Hot pools after"
+    ],
+    "history": "Hanmer Forest was one of the country's early exotic plantations. The trails are kept up by the Hanmer Springs Mountain Bike Club.",
+    "logistics": "Main forest entrance on Jollies Pass Road about 1 km out of town, or in off Bath Street. Get the MTB map from the i-SITE. Logging sometimes closes trails, so check the map is current. Lots of cheap camping in town.",
+    "hazards": "Logging trucks and closed trails. Summer fire risk in the forest.",
+    "season": "Good all summer. Busy over Christmas and New Year.",
+    "links": [
+      {
+        "label": "Hanmer MTB map (2022)",
+        "url": "https://thespa.hanmersprings.co.nz/assets/Hurunui/Maps/Hanmer-Trails-MTB-Map-2022-for-Web.pdf"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "rainbow-road",
+    "name": "Rainbow Road (Hanmer to St Arnaud)",
+    "region": "Molesworth / Upper Clarence",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Hanmer Springs",
+      "lat": -42.5213,
+      "lon": 172.8282
+    },
+    "end": {
+      "name": "St Arnaud",
+      "lat": -41.8011,
+      "lon": 172.8499
+    },
+    "distanceKm": 112,
+    "climbM": null,
+    "highPointM": 1347,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Gravel back road over Island Saddle with a wild camp in the Clarence or Wairau. Part of the TOTS loop."
+      },
+      {
+        "mode": "drive",
+        "days": 1,
+        "note": "About three hours in a 4x4 in good conditions."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 2,
+    "load": 3,
+    "bucket": 4,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "No booking, but Rainbow Station charges for access: $5 per mountain bike, $40 per 4WD."
+    },
+    "summary": "112 km of rough gravel across the high country between Hanmer and St Arnaud, over Island Saddle, the highest public road in the country. Big dry valleys, no traffic to speak of.",
+    "highlights": [
+      "Island Saddle (1,347 m)",
+      "Lake Tennyson",
+      "Upper Clarence and Wairau valleys",
+      "St Arnaud and Nelson Lakes at the finish"
+    ],
+    "history": "Built in the 1950s as maintenance access for a high-voltage line supplying Nelson and Buller. After the 2016 Kaikōura earthquake closed SH1 there was talk of upgrading it as an inland route; nothing came of it. The Rainbow Rage MTB race ran over it from 1996.",
+    "logistics": "Unsealed and not built to any standard. Part of it crosses Rainbow Station, which charges the access fee. Ride it with the Hanmer forest trails at one end and the St Arnaud trails or Maitland Ridge at the other. Getting back: ride it both ways, or ride one way and hitch, or use the 4x4 and do it as a drive with short rides off it. Water from streams.",
+    "hazards": "Fords, washouts, dust from 4x4s, no signal. Hot and exposed, then snow possible on Island Saddle.",
+    "season": "Public access only from 26 December to Easter Monday, so you're there right when it opens.",
+    "links": [
+      {
+        "label": "DOC: Rainbow Road",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/molesworth-reserve/things-to-do/tracks/rainbow-road-hanmer-springs-to-st-arnaud"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rainbow_Road_(New_Zealand)"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 2180562
+    }
+  },
+  {
+    "id": "port-hills-mtb",
+    "name": "Christchurch Port Hills & Adventure Park",
+    "region": "Christchurch",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Christchurch Adventure Park, Worsleys Road",
+      "lat": -43.5902,
+      "lon": 172.6299
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Chairlift-served downhill and flow trails, beginner to double black, plus free public trails on the Port Hills."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Summit Road and the Port Hills tracks are good running."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 2,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "Buy chairlift passes online or on the day; check opening days over Christmas."
+    },
+    "summary": "Christmas-week warm-up on the edge of Christchurch: lift laps at the Adventure Park or pedal the Port Hills trails for views over Lyttelton Harbour.",
+    "highlights": [
+      "Chairlift laps (435 m vertical)",
+      "Black Pearl, Yoda and Shredzilla for the harder stuff",
+      "Port Hills ridge views over the city and harbour"
+    ],
+    "history": "The Adventure Park opened in December 2016 and was hit by the 2017 Port Hills fires. It closed again after the February 2024 fire and reopened later that year with a new pump track.",
+    "logistics": "Ten minutes from central Christchurch. The chairlift takes bikes. Plenty of free riding in Victoria Park and along the Port Hills tracks if you don't want a lift pass.",
+    "hazards": "Fire risk and track closures on hot nor'west days in summer. Lots of walkers on the public tracks.",
+    "season": "Open in summer; the 2026/27 hours weren't published at research time, so check before Christmas. Fire danger can close the hills.",
+    "links": [
+      {
+        "label": "Christchurch Adventure Park",
+        "url": "https://christchurchadventurepark.com/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "queenstown-bike-parks",
+    "name": "Coronet Peak & Cardrona bike parks",
+    "region": "Queenstown / Wānaka",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Coronet Peak base car park",
+      "lat": -44.9272,
+      "lon": 168.7344
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 2,
+        "note": "Chairlift bike parks on two ski fields, a day at each."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 2,
+    "load": 2,
+    "bucket": 3,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "Lift passes online. Cardrona summer season pass is $359 earlybird or $419."
+    },
+    "summary": "Lift-served riding on the Queenstown and Wānaka ski fields. A rest-from-pedalling day that still wears out your arms.",
+    "highlights": [
+      "Coronet Peak's Whakatipu View trail",
+      "Coronet Wednesday sunset sessions",
+      "Cardrona's long descents to the valley"
+    ],
+    "history": "Both ski fields started running bikes on the lifts in summer to use them off-season.",
+    "logistics": "Coronet Peak is 20 minutes from Queenstown, open daily 9am-4pm. Cardrona base is up the Cardrona Valley Road between Queenstown and Wānaka (about -44.8657, 168.9498). A hardtail works on the flow trails; hire a full-suss for the steep stuff.",
+    "hazards": "Busy, fast trails. Hot and dusty in January.",
+    "season": "Coronet Peak: 6 Dec 2026 to 22 Mar 2027. Cardrona: 12 Dec 2026 to 28 Feb 2027, closed Christmas Day, closed Tue and Wed except 28 Dec to 17 Jan when it's daily.",
+    "links": [
+      {
+        "label": "Coronet Peak summer",
+        "url": "https://www.coronetpeak.co.nz/summer"
+      },
+      {
+        "label": "Cardrona bike park",
+        "url": "https://cardrona.com/summer/bike"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "otago-central-rail-trail",
+    "name": "Otago Central Rail Trail",
+    "region": "Central Otago",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Clyde",
+      "lat": -45.1949,
+      "lon": 169.3357
+    },
+    "end": {
+      "name": "Middlemarch",
+      "lat": -45.503,
+      "lon": 170.1259
+    },
+    "distanceKm": 150,
+    "climbM": null,
+    "highPointM": 618,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 3,
+        "note": "Easy railway grade, 3-5 days for most, 2-3 for a fit rider."
+      },
+      {
+        "mode": "hike",
+        "days": 6,
+        "note": "5-7 days on foot."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 3,
+    "load": 2,
+    "bucket": 3,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "None for the trail. Pub rooms along it get busy in summer; camping is easy."
+    },
+    "summary": "The original NZ rail trail, 150 km of easy gravel through the Maniototo between Clyde and Middlemarch. Low load, good for a recovery few days with pub stops.",
+    "highlights": [
+      "Poolburn Gorge tunnels and viaducts",
+      "High point at 618 m between Ranfurly and Oturehua",
+      "Old railway towns and pubs",
+      "Big Central Otago skies"
+    ],
+    "history": "The Otago Central Railway was built in stages and finished around 1900. It closed in April 1990; after the rails were lifted DOC bought the line and turned it into a trail. The Taieri Gorge end still runs as a tourist train from Dunedin.",
+    "logistics": "Clyde to Middlemarch or the other way. Shuttles and bike hire at both ends. Loop it back over the Old Dunstan Road for a gravel return, or link west onto the Roxburgh Gorge and Lake Dunstan trails. Torch for the tunnels.",
+    "hazards": "Heat and no shade in Jan-Feb; carry water between towns. Headwinds.",
+    "season": "Summer is busy but never crowded. Very hot middays.",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Otago_Central_Rail_Trail"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 61108
+    }
+  },
+  {
+    "id": "whakarewarewa-forest",
+    "name": "Whakarewarewa Forest (Redwoods), Rotorua",
+    "region": "Rotorua",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Waipa car park, Waipa State Mill Road",
+      "lat": -38.1774,
+      "lon": 176.2743
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 3,
+        "note": "About 200 km of trails; two or three days barely scratches it."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Lots of walking and running trails through the redwoods."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 3,
+    "load": 2,
+    "bucket": 4,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "Free to ride. Shuttles up the hill are paid and worth booking in January."
+    },
+    "summary": "The country's best-known trail centre, right on the edge of Rotorua: around 200 km of graded singletrack in pine and redwood forest, with shuttles to the top.",
+    "highlights": [
+      "Te Tihi o Tawa from the top of Tawa (765 m)",
+      "Billy T",
+      "Riding through the redwoods",
+      "Hot pools in town after"
+    ],
+    "history": "Te Arawa whenua. The forest began as an exotic tree trial; the redwoods are over a century old. The Rotorua MTB Club built many of the trails, including Te Tihi o Tawa.",
+    "logistics": "Waipa car park on Waipa State Mill Road, about 200 m off SH5, is the main hub: toilets, showers, water, bike wash and hire. Shuttles run to the top. Forest Loop (about 33 km, mostly easy) if you want a tour. Camping and cheap beds in Rotorua.",
+    "hazards": "Busy trails in summer. Logging can close areas.",
+    "season": "Rideable all year; dry and dusty in Jan-Feb. Busiest over the school holidays.",
+    "links": [
+      {
+        "label": "Rotorua NZ: Whakarewarewa MTB",
+        "url": "https://www.rotoruanz.com/things-to-do/forest-s/whakarewarewa-forest-mountain-biking"
+      },
+      {
+        "label": "DOC Te Tihi o Tawa",
+        "url": "https://dxcprod.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/whakarewarewa-state-forest-park/things-to-do/te-tihi-o-tawa-trail/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "timber-trail",
+    "name": "Timber Trail",
+    "region": "Pureora Forest, King Country",
+    "island": "north",
+    "shape": "oneway",
+    "start": {
+      "name": "Pureora trailhead",
+      "lat": -38.5139,
+      "lon": 175.5589
+    },
+    "end": {
+      "name": "Ongarue",
+      "lat": -38.7165,
+      "lon": 175.2826
+    },
+    "distanceKm": 84,
+    "climbM": 1412,
+    "highPointM": 940,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Grade 3, two days with a camp at Piropiro. Fit riders do it in one."
+      },
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "One long day with a shuttle."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 2,
+    "load": 3,
+    "bucket": 3,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "Shuttles, lodges and glamping along the trail book out in summer; camping at Piropiro is first come."
+    },
+    "summary": "Two days through podocarp forest in the middle of the North Island on old logging tramways, with eight big suspension bridges. Easy grade, very good riding.",
+    "highlights": [
+      "Maramataha Bridge (141 m)",
+      "Side walk up Mt Pureora (1,165 m)",
+      "Ongarue Spiral",
+      "Old-growth rimu and tōtara"
+    ],
+    "history": "The southern half follows the Ellis and Burnand tramway, which fed logs (mostly rimu) to a sawmill at Ongarue from 1903 until it closed in 1966. The trail officially opened on 30 March 2013.",
+    "logistics": "Pureora trailhead in the north, Ongarue in the south. Piropiro campsite in the middle (end of Kokomiko Road, Waimiha) is the usual overnight; Maramataha Bridge is a 30-minute climb from it. 35 bridges in all. Shuttles and bag transfers run from Taumarunui and the trail operators.",
+    "hazards": "Remote with little signal. Wasps in late summer.",
+    "season": "Open all year. Good in summer; the forest keeps it cool.",
+    "links": [
+      {
+        "label": "Timber Trail",
+        "url": "https://www.timbertrail.nz/"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timber_Trail"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 3504704
+    }
+  },
+  {
+    "id": "42-traverse",
+    "name": "42 Traverse",
+    "region": "Tongariro Forest, National Park",
+    "island": "north",
+    "shape": "oneway",
+    "start": {
+      "name": "Kapoors Road end",
+      "lat": -39.1122,
+      "lon": 175.5385
+    },
+    "end": {
+      "name": "Ohinetonga Road, Ōwhango",
+      "lat": -38.9943,
+      "lon": 175.4006
+    },
+    "distanceKm": 46,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Old logging road through Tongariro Forest, mostly downhill north from Kapoors Road. Some very technical bits."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Part of it is Te Araroa."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 3,
+    "bucket": 3,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "Book a shuttle back from Ōwhango to Kapoors Road (operators in National Park village)."
+    },
+    "summary": "Classic North Island backcountry ride on an old forestry road through Tongariro Forest, with stream crossings and big climbs, ending in Ōwhango. Pair it with the Tongariro Crossing on foot.",
+    "highlights": [
+      "Views of Tongariro and Ruapehu",
+      "Mako and Waione stream crossings",
+      "Native forest the whole way"
+    ],
+    "history": "An old logging road, named after State Forest 42.",
+    "logistics": "Start at the end of Kapoors Road, about 16 km along SH47 from National Park village, then 6 km in. Finish on Ohinetonga Road into Ōwhango. A big landslip blocks vehicles in the middle; bikes and walkers use the bypass, don't cross the slip itself.",
+    "hazards": "Unbridged streams rise fast after rain. Slips, ruts, holes, steep drop-offs, blind corners, unsigned junctions. Patchy signal.",
+    "season": "4WDs, quads and motorbikes are allowed in from each end 1 Dec to 30 April, so expect them in summer. Bikes are fine all year apart from DOC's winter breaks.",
+    "links": [
+      {
+        "label": "DOC 42 Traverse",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-forest-conservation-area/things-to-do/42-traverse/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 3563972
+    }
+  },
+  {
+    "id": "bridge-to-nowhere",
+    "name": "Mangapurua Track to the Bridge to Nowhere",
+    "region": "Whanganui National Park",
+    "island": "north",
+    "shape": "oneway",
+    "start": {
+      "name": "Ruatiti Road end",
+      "lat": -39.2257,
+      "lon": 175.1718
+    },
+    "end": {
+      "name": "Mangapurua Landing, Whanganui River",
+      "lat": -39.2828,
+      "lon": 174.9638
+    },
+    "distanceKm": 35.4,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "About 5.5 hours riding, then a jet boat to Pipiriki. Part of the Mountains to Sea trail."
+      },
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Camp at Johnson's or Mosley's clearing and take your time."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "About 11 hours on foot."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 3,
+    "bucket": 4,
+    "source": "suggested",
+    "booking": {
+      "required": true,
+      "note": "Jet boat pick-up at Mangapurua Landing must be booked before you set off; shuttles too. Two companies do it."
+    },
+    "summary": "Ride down an abandoned soldier-settler valley to a concrete bridge in the middle of the bush, then a jet boat down the Whanganui River. One of the odder days out in the country.",
+    "highlights": [
+      "Bridge to Nowhere",
+      "Mangapurua Trig views to Ruapehu and Taranaki",
+      "Bluff sections high above the stream",
+      "Jet boat down the Whanganui"
+    ],
+    "history": "After the First World War the government opened the Mangapurua and Kaiwhakauka valleys to returned soldiers; there were 30 farms in the Mangapurua at the peak. Bad access, erosion and the Depression drove most out, and the last left in 1942 after the government stopped fixing the road. The concrete bridge (1936) is what's left.",
+    "logistics": "Start at the Ruatiti Road end, north of Raetihi off SH4 (or from Whakahoro, 40 km). Jet boat from the Landing to Pipiriki, or back up to Whakahoro. Camping with toilets and water at Mangapurua Trig, Mosley's and Johnson's; water and toilet at Bettjeman's; shelter near the Landing. Streams can be dry in summer, carry water and treat it. No fires.",
+    "hazards": "Bluffs with drops up to 70 m; walk the bike where signed. Rockfall, slips, mud when wet. Wasps, worst January to May. No signal; take a PLB. Quad bikes and hunters.",
+    "season": "The track closes over winter and reopens for summer when it's cleared; check it's open before booking the boat. Dry weather only.",
+    "links": [
+      {
+        "label": "DOC Mangapurua/Kaiwhakauka Track",
+        "url": "https://www.doc.govt.nz/mangapurua-kaiwhakauka-track"
+      },
+      {
+        "label": "Mountains to Sea trail",
+        "url": "https://www.mountainstosea.nz/mangapurua-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 21288588
+    }
+  },
+  {
+    "id": "makara-peak",
+    "name": "Mākara Peak Mountain Bike Park",
+    "region": "Wellington",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Mākara Peak car park, South Karori Road",
+      "lat": -41.2885,
+      "lon": 174.7073
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "About 40 km of trails in 250 ha, all grades."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Open to walkers and runners too."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 2,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "Free."
+    },
+    "summary": "Wellington's volunteer-built bike park in Karori, ten minutes from the city. A good half day around the ferry crossing.",
+    "highlights": [
+      "Summit views over Wellington and the Strait",
+      "Trails for every grade",
+      "Next to Zealandia"
+    ],
+    "history": "Wellington City Council set aside about 200 ha of old farmland in 1998, and volunteers have been building track, trapping pests and planting ever since (over 35,000 native seedlings by 2014).",
+    "logistics": "Car park and information board on South Karori Road. Free and open to everyone.",
+    "hazards": "Wellington wind on the tops.",
+    "season": "Any time. Ride it the day before or after the Cook Strait ferry.",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Makara_Peak_Mountain_Bike_Park"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "remutaka-cycle-trail",
+    "name": "Remutaka Cycle Trail (Wairarapa end)",
+    "region": "Wairarapa / Remutaka",
+    "island": "north",
+    "shape": "oneway",
+    "start": {
+      "name": "Cross Creek car park, Western Lake Road",
+      "lat": -41.172,
+      "lon": 175.2467
+    },
+    "end": {
+      "name": "Remutaka Cycle Trail on the Palliser Bay coast",
+      "lat": -41.3925,
+      "lon": 174.9896
+    },
+    "distanceKm": 115,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "From the Wairarapa end: Cross Creek up the Incline to Summit and back, then the coast road to Ocean Beach."
+      },
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Full 115 km from Petone, via the Hutt River, the Incline, Lake Wairarapa and the Palliser Bay coast."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 2,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "None. Shuttles back from the coast need booking."
+    },
+    "summary": "Easy Great Ride over the old Remutaka Incline railway, through tunnels to the summit, then round the lake and out to the wild Palliser Bay coast. Good recovery day if you're doing No. 8 Wired.",
+    "highlights": [
+      "Remutaka Incline and Summit Tunnel (500 m)",
+      "Cross Creek railway settlement site",
+      "Palliser Bay coast"
+    ],
+    "history": "The Incline was the steep middle of the Wellington to Wairarapa railway, worked by Fell engines gripping a centre rail from 1878 until the Remutaka rail tunnel opened in 1955.",
+    "logistics": "Sections: Petone to Maymorn 35 km, Maymorn to Cross Creek 25 km, Cross Creek to Ocean Beach 36 km, Ocean Beach to Ōrongorongo 19 km. From the Wairarapa side, park at Cross Creek off Western Lake Road near Featherston. Torch for the tunnels. The mapped line covers the rail trail (Maymorn to Cross Creek) only.",
+    "hazards": "Strong wind on the exposed Incline; you may have to walk. Rough tunnel floors. Coast road exposed to southerlies.",
+    "season": "Fine all summer. Busy on weekends.",
+    "links": [
+      {
+        "label": "NZ Cycle Trail",
+        "url": "https://nzcycletrail.com/find-your-ride/23-great-rides/remutaka-cycle-trail"
+      },
+      {
+        "label": "Plan your ride (WellingtonNZ)",
+        "url": "https://www.wellingtonnz.com/visit/trails/plan-your-ride-remutaka-cycle-trail"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 21389806
+    }
+  }
+]

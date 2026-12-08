@@ -1,0 +1,598 @@
+[
+  {
+    "id": "abel-tasman-coast-track",
+    "name": "Abel Tasman Coast Track",
+    "region": "Abel Tasman",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Mārahau car park",
+      "lat": -40.9971,
+      "lon": 173.0053
+    },
+    "end": {
+      "name": "Wainui car park",
+      "lat": -40.8097,
+      "lon": 172.9562
+    },
+    "distanceKm": 60,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 3,
+        "note": "Mārahau to Tōtaranui over 2 to 3 days, then a water taxi back to Mārahau. Going on to Wainui adds a day and leaves you a long way from the car."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Mārahau to Tōtaranui is a long but runnable day on a wide, well-graded track. Book the water taxi back before you set off."
+      },
+      {
+        "mode": "kayak",
+        "days": 2,
+        "note": "Rentals need at least two people and sea kayak experience, so solo it's a guided trip. Most outfits in Mārahau sell kayak-one-day, walk-the-next combos with a water taxi between."
+      },
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Bikes only allowed on the Wainui to Gibbs Hill to Tōtaranui section, and only 1 May to 30 September. Not an option in summer."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 3,
+    "load": 2,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Definitely worth doing, either walking it or in a kayak.",
+    "booking": {
+      "required": true,
+      "note": "Great Walk. Every hut and campsite has to be booked on the DOC site, all year. 1 Oct to 30 Apr an international adult pays $31 a night to camp or $84 in a hut, two nights max at each, one night at Tōtaranui. Christmas to the end of January goes early, so book as soon as dates are fixed. Water taxis and kayak trips book separately."
+    },
+    "summary": "Three days along the coast from Mārahau, beach to beach through bush, with tidal estuaries to time and a water taxi back. The easiest Great Walk and the busiest in summer.",
+    "highlights": [
+      "Golden sand bays with clear water: Anchorage, Bark Bay, Onetahuti, Awaroa",
+      "Cleopatra's Pool, a rock pool and natural slide up the Torrent River",
+      "Fur seals at Tonga Island Marine Reserve, best seen from a kayak",
+      "Wading the Awaroa Inlet at low tide",
+      "Falls River swing bridge"
+    ],
+    "history": "Abel Tasman anchored in Golden Bay in December 1642 and lost four men in a clash with Ngāti Tūmatakōkiri, the first meeting between Māori and Europeans. The park was set up in 1942, 300 years later, and is the smallest national park in the country. Awaroa beach was bought by a public crowdfunding campaign in 2016 and handed to the park.",
+    "logistics": "Park at the Abel Tasman car park in Mārahau. Water taxis run from Mārahau and Kaiteriteri to the bays as far north as Tōtaranui but no further, and need booking. Tōtaranui is the sensible end; Wainui needs a car shuttle round via Tākaka Hill. Water at huts and campsites isn't treated, so boil or filter it, and carry 1 to 2 litres between. Nothing to buy on the track. No bikes in summer, and no dogs in the national park.",
+    "hazards": "Tides set the day. Torrent Bay and Bark Bay estuaries are 2 hours either side of low tide or take the all-tide track. Awaroa Inlet has no high-tide track: cross in daylight, from 1.5 hours before to 2 hours after low tide, and allow 25 minutes. Goat Bay gets cut off on big tides. Print the tide table before you go. Sandflies at every beach.",
+    "season": "Peak season and peak prices. Crowded from Christmas to the end of January, with day walkers and kayaks at every bay near Mārahau. Warm sea, good for swimming. Fire bans are usual in summer.",
+    "links": [
+      {
+        "label": "DOC: Abel Tasman Coast Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/"
+      },
+      {
+        "label": "DOC: Great Walks bookings",
+        "url": "https://bookings.doc.govt.nz/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 5987159
+    }
+  },
+  {
+    "id": "angelus-hut-robert-ridge",
+    "name": "Angelus Hut via Robert Ridge",
+    "region": "Nelson Lakes",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Mt Robert car park",
+      "lat": -41.8212,
+      "lon": 172.8084
+    },
+    "distanceKm": 23.4,
+    "climbM": null,
+    "highPointM": 1794,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Up Pinchgut and along Robert Ridge to the hut (12.2 km), night at the lake, down the Speargrass valley (11.2 km) to the same car park."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Fine as a big day loop if the weather's settled. Carry all your water up the ridge."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 2,
+    "load": 4,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "A must. Go to Angelus Hut.",
+    "booking": {
+      "required": true,
+      "note": "Hut and campsite both have to be booked all year on the DOC site, no walk-ins. 1 Dec to 29 Feb the hut is $40 a night on weekdays and $42 at weekends (28 bunks), camping $19 weekdays and $21 weekends. Summer weekends fill well ahead; weekdays are easier. If nothing shows online it's full."
+    },
+    "summary": "Two-day ridge walk from Mt Robert car park to a hut on a glacial lake, then back down the Speargrass valley. Best hut walk in the top of the South.",
+    "highlights": [
+      "Robert Ridge, hours of open tops with Lake Rotoiti below",
+      "Julius Summit (1,794 m)",
+      "Angelus Hut at 1,650 m on the shore of Lake Angelus",
+      "Sunset and sunrise over the Angelus basin",
+      "Bushline Hut on the way up"
+    ],
+    "history": "Nelson Lakes became a national park in 1956. Lake Rotoiti and the ranges round it were on Māori routes between Te Tau Ihu and the West Coast. Angelus Hut got a booking system in 2017 after DOC counted up to 52 people squeezed into its 28 bunks on holiday weekends.",
+    "logistics": "From St Arnaud take SH63 west for 2 km, then Mount Robert Road 4.9 km to the car park at the end. The gate at the bottom gets locked when the road's icy, which won't matter in summer. No water on Robert Ridge at all, so fill up before Pinchgut. Bring a stove, the hut has none, and carry your rubbish out. No bikes or dogs in the national park. Isolated car parks get broken into, so leave nothing in the 4x4; the Nelson Lakes Visitor Centre in St Arnaud has bag storage. Phone signal only in patches on the ridge, take a PLB. The OSM track here has a gap between Speargrass Hut and Angelus Hut (the Speargrass Creek route isn't mapped as a joined path), so the line on the map stops short; the route is marked with poles on the ground.",
+    "hazards": "Robert Ridge is exposed for hours, with high wind and whiteout at any time of year. If the weather turns, come down Speargrass instead, which is the bad-weather route, but its streams are unbridged and rise fast after rain. Snow can hang on into December. Wasps are bad January to April, sandflies everywhere. Treat water.",
+    "season": "The best time for it. Snow is usually gone by late December. A hut warden is there in peak season. Hut prices go up 1 Dec to 29 Feb.",
+    "links": [
+      {
+        "label": "DOC: Angelus Hut tracks and routes",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/angelus-hut-tracks-and-routes/"
+      },
+      {
+        "label": "DOC: Angelus Hut booking",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/huts/angelus-hut/"
+      },
+      {
+        "label": "DOC: Robert Ridge route",
+        "url": "https://www.doc.govt.nz/link/16fda8320dec4f44b5c299c9900bb8f6.aspx"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        29461269,
+        418138739,
+        42290274,
+        42289241,
+        42289608,
+        657356766,
+        1171636156,
+        657356763,
+        198862421,
+        198862420
+      ]
+    }
+  },
+  {
+    "id": "blue-lake-travers-sabine",
+    "name": "Blue Lake via the Travers–Sabine Circuit",
+    "region": "Nelson Lakes",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Kerr Bay, St Arnaud",
+      "lat": -41.8091,
+      "lon": 172.8448
+    },
+    "distanceKm": 80,
+    "climbM": null,
+    "highPointM": 1787,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 6,
+        "note": "Up the Travers valley, over Travers Saddle, side trip from West Sabine Hut to Blue Lake and back, then out via Sabine Hut and Speargrass. Or go from Sabine Hut up the Mt Cedric route to Angelus Hut and finish on Robert Ridge, which ties in the Angelus walk."
+      },
+      {
+        "mode": "run",
+        "days": 3,
+        "note": "Fast-packing it in three long days is possible, using the huts. The Blue Lake side trip still eats most of a day."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 6,
+    "load": 5,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "Really recommends heading out to Blue Lake.",
+    "booking": {
+      "required": true,
+      "note": "Blue Lake Hut (16 bunks) has to be booked online, no walk-ins: 1 Dec to 29 Feb $29 weekdays, $34 weekends, or $15 to camp. It's the one that fills, Christmas to Easter. The other huts on the circuit charge seasonal fees; check each hut page on DOC before going, as rules have been changing. Carry hut tickets or a pass."
+    },
+    "summary": "Five or six days up the Travers valley, over a 1,787 m saddle and down to the Sabine, with an out-and-back to Blue Lake, thought to be the clearest natural freshwater lake in the world. Proper backcountry.",
+    "highlights": [
+      "Rotomairewhenua / Blue Lake, violet-blue and clear to 70 to 80 metres",
+      "Travers Saddle (1,787 m), snow poles over the tops",
+      "Upper Travers Hut under the saddle",
+      "West Sabine gorge and swing bridge",
+      "Option to link to Angelus Hut over Mt Cedric"
+    ],
+    "history": "Rotomairewhenua means lake of the peaceful lands. It's tapu to Ngāti Apa ki te Rā Tō, so no swimming, washing or filling bottles in it. NIWA measured its visibility at 70 to 80 metres in 2011, close to distilled water. The circuit is part of Te Araroa, so expect through-walkers heading south in summer.",
+    "logistics": "Park at Kerr Bay or the Mt Robert car park and walk the Lakeside track to Lakehead Hut, or take a water taxi up Lake Rotoiti to save half a day. If you finish via Speargrass you come out at Mt Robert car park, 5 km or so by road from Kerr Bay. Blue Lake is 7 hours return from West Sabine Hut, so it's a night at Blue Lake Hut. The West Sabine to Sabine Hut section now takes about 6 hours because of storm damage. The Rotoroa route out to Rotoroa village is permanently closed. Clean boots and bottles at the biosecurity stations at Coldwater, Lakehead and Sabine huts. Treat all water. No bikes or dogs.",
+    "hazards": "Travers Saddle can freeze any month, and the Sabine side is avalanche terrain with over 20 known paths, so don't stop between the avalanche signs. Don't use John Tait Hut in a storm or when snow is on the valley floor. Streams are mostly bridged but some go bad after heavy rain. Wasps are bad January to April, sandflies everywhere, and norovirus has gone round the huts before. Car parks get broken into.",
+    "season": "Best window of the year: saddle usually clear of snow by late December, long days. Blue Lake Hut fills over Christmas to Easter, and Te Araroa walkers pass through in numbers.",
+    "links": [
+      {
+        "label": "DOC: Travers–Sabine Circuit",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/travers-sabine-circuit/"
+      },
+      {
+        "label": "DOC: Blue Lake Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/huts/blue-lake-hut/"
+      },
+      {
+        "label": "NZ Avalanche Advisory",
+        "url": "https://www.avalanche.net.nz/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 17722735
+    }
+  },
+  {
+    "id": "queen-charlotte-track",
+    "name": "Queen Charlotte Track",
+    "region": "Marlborough Sounds",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Picton (boat to Ship Cove)",
+      "lat": -41.2855,
+      "lon": 174.005
+    },
+    "end": {
+      "name": "Anakiwa",
+      "lat": -41.2655,
+      "lon": 173.9106
+    },
+    "distanceKm": 73.5,
+    "climbM": 1870,
+    "highPointM": 475,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 2,
+        "note": "Grade 3 to 5 Great Ride, about 13 hours of riding. Two days for a strong rider: Ship Cove to Camp Bay is 30 km, Camp Bay to Torea Saddle 23 km with the big climbing, Torea Saddle to Anakiwa 20.5 km."
+      },
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Panniers aren't allowed, so frame and seat bags only, or let the boat move your gear between jetties and ride with a day pack."
+      },
+      {
+        "mode": "hike",
+        "days": 4,
+        "note": "Four or five days staying at DOC campsites or lodges, with bags moved by boat if you like."
+      },
+      {
+        "mode": "run",
+        "days": 2,
+        "note": "Ridge running above the sounds; two days with a night at a campsite or lodge in the middle."
+      },
+      {
+        "mode": "kayak",
+        "days": 1,
+        "note": "Guided and rental kayaks run in Queen Charlotte Sound. If you land on the private sections you still need a pass."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 2,
+    "load": 3,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Beautiful, the Marlborough Sounds and Queen Charlotte Track.",
+    "booking": {
+      "required": true,
+      "note": "DOC campsites on the track must be booked all year. You need a QCTLC pass for the private land between Kenepuru Saddle, Torea Saddle, Te Mahia Saddle and Anakiwa; Walking Access lists it at $30 for 5 days. Buy it on the QCT app or at Picton isite before you lose signal. Book the boat to Ship Cove ahead in summer, and on a bike it has to be the 8am one."
+    },
+    "summary": "Ridge-top track along the Marlborough Sounds from Ship Cove to Anakiwa, with the sea on both sides for most of it. Open to bikes all year, which makes it a two-day ride.",
+    "highlights": [
+      "Ship Cove / Meretoto, where Cook anchored on all three voyages",
+      "Kenepuru Saddle to Torea Saddle ridge, views over both Queen Charlotte and Kenepuru sounds",
+      "Swimming at Mistletoe Bay",
+      "Boat ride out through Queen Charlotte Sound / Tōtaranui"
+    ],
+    "history": "Te Ātiawa, Ngāti Rāruā and other iwi lived around Tōtaranui long before Europeans. James Cook spent weeks at Meretoto / Ship Cove on all three of his voyages between 1770 and 1777, and named the sound after Queen Charlotte. Much of the track crosses private farmland, which is why there's a landowners' pass.",
+    "logistics": "Leave the 4x4 in Picton and take a water taxi to Ship Cove (Cougar Line, Beachcomber and others), or park at Anakiwa and boat back. The same boats move bags between jetties if you don't want to carry them. DOC campsites are spread along the track; lodges and backpackers too. Water at campsites needs treating. Walkers have right of way; use a bell. The clay gets greasy after rain. Ship Cove jetty is under maintenance 11 to 15 January 2027 but stays open.",
+    "hazards": "Clay surface is slippery when wet. Long, steep climbs on the Camp Bay to Torea Saddle section. Busy with walkers on the Ship Cove end in summer. Fire risk in dry spells; fire bans are common.",
+    "season": "Ship Cove to Camp Bay used to be closed to bikes over summer; it's now open all year, but in summer riders must take the 8am boat to get ahead of walkers. Busiest over Christmas and January. Warm sea for swimming.",
+    "links": [
+      {
+        "label": "Queen Charlotte Track",
+        "url": "https://www.qctrack.co.nz/"
+      },
+      {
+        "label": "Bike the track",
+        "url": "https://www.qctrack.co.nz/bike-the-track/"
+      },
+      {
+        "label": "QCTLC pass",
+        "url": "https://qctrack.co.nz/track-info/qctlc-pass"
+      },
+      {
+        "label": "DOC: fees and bookings",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/queen-charlotte-track/fees-and-bookings"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 2835938
+    }
+  },
+  {
+    "id": "kaikoura-whales-peninsula",
+    "name": "Kaikōura whales, seals and the peninsula walkway",
+    "region": "Kaikōura",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Point Kean car park",
+      "lat": -42.4228,
+      "lon": 173.7161
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Whale Watch boat in the morning, peninsula walkway in the afternoon."
+      },
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Peninsula walkway, Point Kean to South Bay along the clifftops, back along the shore at low tide. Allow 3 hours for the whole 11.7 km from town."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "The clifftop path makes an easy run with seals at the end."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 1,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Go to Kaikōura for the animals.",
+    "booking": {
+      "required": true,
+      "note": "Whale Watch Kaikōura says to book well ahead; summer departures fill. Fares on their site run $60 to $185 for the main boat. If no whale is seen you get 80% back; if they cancel for weather you get it all back. Cancel 48 hours ahead for a refund. Walkway is free."
+    },
+    "summary": "Sperm whales a few kilometres offshore, fur seals asleep on the rocks at Point Kean, and a clifftop walk round the peninsula. A day stop between Picton and Christchurch.",
+    "highlights": [
+      "Sperm whales, which live off Kaikōura all year, from the Whale Watch boat",
+      "Fur seals at Point Kean, often on the car park rocks",
+      "Clifftop walkway to South Bay with views back to the Seaward Kaikōura Range",
+      "Dusky dolphins and albatross on boat trips",
+      "Crayfish from a roadside caravan"
+    ],
+    "history": "Kaikōura means meal of crayfish, after the ancestor Tama ki te Rangi who stopped here to eat them. Ngāti Kurī have lived on the peninsula for centuries, and there are old pā sites along the walkway. Robert Fyffe ran a whaling station here from 1842, and Fyffe House is still standing. Ngāti Kurī started Whale Watch Kaikōura in 1987. The 7.8 earthquake in November 2016 lifted the coast round the peninsula, leaving new rock shelves above the tide.",
+    "logistics": "Check in for Whale Watch at the Whaleway Station in town; a bus takes you to the boats at South Bay. Be on time, they don't wait. The walkway starts at the Point Kean car park at the end of Fyffe Quay; South Bay car park is the other end. Freedom camping in town is limited; there are campgrounds.",
+    "hazards": "Keep 20 metres from seals and never get between a seal and the sea. The shoreline route is only passable at low tide. Boats get cancelled in a southerly swell, and it can be rough; take seasickness pills if you get sick. Clifftop path is fenced in places but not all.",
+    "season": "Whales are here year-round. Summer is busy and boats book up, so leave a spare day in case of weather. Long daylight for an evening walk.",
+    "links": [
+      {
+        "label": "Whale Watch Kaikōura",
+        "url": "https://www.whalewatch.co.nz/"
+      },
+      {
+        "label": "DOC: Kaikōura Peninsula Walkway",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "mt-fyffe",
+    "name": "Mt Fyffe",
+    "region": "Kaikōura",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Mt Fyffe car park",
+      "lat": -42.3511,
+      "lon": 173.568
+    },
+    "distanceKm": 14,
+    "climbM": null,
+    "highPointM": 1602,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Car park to the summit and back on the same 4WD track, 14 km. Mt Fyffe Hut is 5 hours return on its own."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Steady 4WD track the whole way, good hill rep with the sea behind you."
+      },
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Bikes are allowed. It's very steep, so expect to push a fair bit, and a fast descent back down; give way to walkers."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 3,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Go to Kaikōura for the animals.",
+    "booking": {
+      "required": false,
+      "note": "No booking for the track. Check DOC for Mt Fyffe Hut if staying for a sunrise; details weren't on the track page."
+    },
+    "summary": "Straight up a 4WD track behind Kaikōura to a 1,602 m summit, looking down on the town and peninsula. A big morning out before the cloud comes in.",
+    "highlights": [
+      "Summit view over Kaikōura, the peninsula and the Pacific",
+      "Mt Fyffe Hut, a good place to watch the sun come up over the sea",
+      "Lookout by the firepond, about an hour up, if you want a short one"
+    ],
+    "history": "Named after Robert Fyffe, who ran the whaling station on the peninsula from 1842. The range is the Seaward Kaikōura, part of Ka Whata Tu o Rakihouia Conservation Park.",
+    "logistics": "About 15 km from Kaikōura via Ludstone, Swamp and Postman's Roads to the car park; no vehicles beyond it. Take all your water. Dogs only with a DOC permit. Recent storms have damaged roads round Kaikōura, so check the district council site before driving in.",
+    "hazards": "Exposed above the bush and windy even on a fine day; take a jacket. Hot and shadeless on the lower track in summer. Don't cross any stream in flood.",
+    "season": "Go early: cloud often builds on the range by midday. Hot on the way up in January.",
+    "links": [
+      {
+        "label": "DOC: Mt Fyffe",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/ka-whata-tu-o-rakihouia-clarence/things-to-do/tracks/mt-fyffe-hutkowhai-saddle-route"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        206295868,
+        439756128
+      ]
+    }
+  },
+  {
+    "id": "arthurs-pass-avalanche-peak",
+    "name": "Arthur's Pass and Avalanche Peak",
+    "region": "Arthur's Pass",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Arthur's Pass Visitor Centre",
+      "lat": -42.9412,
+      "lon": 171.5628
+    },
+    "distanceKm": 6.8,
+    "climbM": 1100,
+    "highPointM": 1833,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Up Avalanche Peak Track, along the ridge to the summit, down Scotts Track. 4 to 6 hours for a fit walker."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "A short, savage hill run: 1,100 m in about 2.5 km on the way up. Slow going on the scree and rock up top."
+      },
+      {
+        "mode": "drive",
+        "days": 1,
+        "note": "SH73 from Christchurch to the West Coast over the pass, with stops at Castle Hill and the Otira Viaduct lookout."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 3,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Really good to drive through.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book for the walk. Talk to the Arthur's Pass Visitor Centre before going up."
+    },
+    "summary": "Drive over the Southern Alps on SH73, and stop in the village for the steep loop up Avalanche Peak. The best day walk in the park, with Mt Rolleston and its glacier straight across.",
+    "highlights": [
+      "Avalanche Peak summit (1,833 m), looking across to Mt Rolleston and the Crow Glacier",
+      "Kea on the summit ridge, who will take anything left out",
+      "Castle Hill limestone boulders on the drive in from Christchurch",
+      "Otira Viaduct and the drop down to the West Coast",
+      "Devils Punchbowl Falls, a short walk from the village"
+    ],
+    "history": "Ngāi Tahu used the pass on pounamu trails between Canterbury and the West Coast. Arthur Dudley Dobson was shown it by Tarapuhi of Poutini Ngāi Tahu in 1864, and the coach road went over a couple of years later for the gold rush. The rail tunnel under the pass opened in 1923. Arthur's Pass was the South Island's first national park, set up in 1929.",
+    "logistics": "Arthur's Pass village is on SH73, about two hours from Christchurch. Both tracks start on the main road: Avalanche Peak Track behind the visitor centre, Scotts Track about 700 m west of it. Go up Avalanche Peak Track and down Scotts, which is less steep. No water above the bushline. No bikes on the tracks and no dogs in the national park. Village has a café, a shop and DOC campsites; there's a cheap DOC campsite at Klondyke Corner further east.",
+    "hazards": "Steep, loose and exposed above the bushline; follow the yellow poles. People have died walking off the wrong side in cloud, so turn back if you can't see the poles. Weather changes fast and it can snow in summer. Kea will wreck your gear and your car's rubber seals. The SH73 road can close after slips or snow.",
+    "season": "Good in summer if the forecast is clear. Afternoon cloud is common, so start early. Busy car parks on fine weekends.",
+    "links": [
+      {
+        "label": "DOC: Avalanche Peak route",
+        "url": "https://www.doc.govt.nz/avalanche-peak-route"
+      },
+      {
+        "label": "NZTA: road conditions",
+        "url": "https://www.journeys.nzta.govt.nz/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        288009648,
+        403488189,
+        403488190,
+        403488191,
+        403488192,
+        16234818,
+        16235193
+      ]
+    }
+  },
+  {
+    "id": "franz-josef-glacier",
+    "name": "Franz Josef Glacier and Alex Knob",
+    "region": "West Coast",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Alex Knob car park",
+      "lat": -43.4124,
+      "lon": 170.177
+    },
+    "distanceKm": 17.2,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Alex Knob up and back, 17.2 km and steep. Add the glacier valley walk from the main glacier car park the same afternoon."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Alex Knob is a long steady climb through rainforest, fine as a hill run."
+      },
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Heli-hike: about 4 hours in all with 2.5 hours on the ice. It's the only way onto the glacier now."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 3,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "The Franz Josef area is cool.",
+    "booking": {
+      "required": false,
+      "note": "Walks are free. The heli-hike books through Franz Josef Glacier Guides (0800 484 337); spaces are limited in summer and flights get cancelled in bad weather, so leave a spare day. DOC was charging for the glacier car parks ($2.50 per half hour, $20 a day, card only) as a trial to 30 June 2026; check whether it's still on."
+    },
+    "summary": "Steep climb through rainforest to Alex Knob for the best view down onto the glacier, then the valley walk to see the ice from below. A heli-hike if the budget stretches.",
+    "highlights": [
+      "View down the length of Franz Josef Glacier from Alex Knob",
+      "Rata Lookout and Christmas Lookout on the way up",
+      "Glacier valley walk to the viewpoint below the ice",
+      "Roberts Point Track's swing bridges and polished rock, for an advanced alternative",
+      "Lake Wombat side track"
+    ],
+    "history": "The Māori name Kā Roimata o Hine Hukatere means the tears of Hine Hukatere, whose lover fell from the mountains and whose tears froze into the glacier. Julius von Haast named it after the Austrian emperor in 1865. The glacier has pulled back several kilometres since the 1800s, and since the 2010s it's been too unstable to walk onto from the valley.",
+    "logistics": "Alex Knob car park is on the right of the glacier access road, about 2 km from the turnoff south of Franz Josef township, over the Waiho bridge. About 2 hours to Rata Lookout, another hour to Christmas Lookout, then on to the top. No water on the track, so carry plenty. The glacier valley walk and Roberts Point Track (12.3 km return, advanced) start from the main glacier car park at the end of the road. No bikes on these tracks. Dogs are restricted.",
+    "hazards": "Steep and muddy on Alex Knob; proper boots. The valley floor gets rockfall and flash floods, and the access road and tracks close when the Waiho rises. Stay behind the barriers; the glacier face collapses without warning. Roberts Point has slippery rock and swing bridges and isn't for all conditions.",
+    "season": "Start early: summer afternoons usually bring cloud and you'll see nothing from the top. Lots of rain on the West Coast even in summer, and sandflies are bad. Heli-hikes book up over Christmas and January.",
+    "links": [
+      {
+        "label": "DOC: Alex Knob Track",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/alex-knob-track"
+      },
+      {
+        "label": "DOC: Franz Josef Glacier walk",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/tracks/franz-josef-glacier-ka-roimata-o-hine-hukarere-walk"
+      },
+      {
+        "label": "Franz Josef Glacier Guides heli-hike",
+        "url": "https://www.franzjosefglacier.com/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        29283160,
+        403670224,
+        403670225,
+        29283162
+      ]
+    }
+  }
+]

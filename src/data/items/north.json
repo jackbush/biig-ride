@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "russell-bay-of-islands",
+    "name": "Russell, Bay of Islands",
+    "region": "Bay of Islands",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Russell Wharf",
+      "lat": -35.2619,
+      "lon": 174.1206
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "drive",
+        "days": 1,
+        "note": "Car ferry Opua to Okiato, then 10 minutes into town. Or park in Paihia and take the passenger ferry."
+      },
+      {
+        "mode": "kayak",
+        "days": 1,
+        "note": "Kayak hire around the bay from Paihia and Russell for paddling out to the islands."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Short run up Flagstaff Hill (Maiki) behind town for the view over the bay."
+      }
+    ],
+    "recommendedMode": "drive",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Loved Russell and the Bay of Islands.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book for the town. The Opua to Okiato car ferry runs without bookings. Boat trips out to the islands are worth booking a few days ahead over Christmas and New Year."
+    },
+    "summary": "Small old whaling town across the water from Paihia, with a waterfront strip, the country's oldest surviving church and a lookout hill over the bay. Good base for a day on the water.",
+    "highlights": [
+      "The Strand waterfront and Russell Wharf",
+      "Christ Church (1835-36), bullet holes from 1845 still in the walls",
+      "Flagstaff Hill (Maiki) lookout",
+      "Boat or kayak out to the islands",
+      "Waitangi Treaty Grounds across the bay in Paihia"
+    ],
+    "history": "Kororāreka was a Ngāpuhi settlement that became the biggest whaling port in the southern hemisphere from the 1820s, with a reputation as the hell hole of the Pacific. Hobson read his proclamations in Christ Church on 30 January 1840, days before the Treaty was signed across the bay at Waitangi. In 1845 Hōne Heke cut down the flagstaff on Maiki and the town was attacked and largely burnt. The capital, briefly at Okiato (then called Russell), moved to Auckland in 1841 and the Russell name drifted over to Kororāreka.",
+    "logistics": "From SH1 go through Kawakawa to Opua for the car ferry to Okiato, about 15 minutes across. Passenger ferries run Paihia to Russell all day. No freedom camping in town; holiday parks and DOC sites around the bay. Long drive from Auckland, about 3.5 hours, so it pairs with a trip up to Te Paki and Cape Reinga.",
+    "hazards": "Nothing much. Ferry queues and town parking get bad over the holidays.",
+    "season": "Peak season from Boxing Day to mid January, busy and dearer. Late January and February are calmer.",
+    "links": [
+      {
+        "label": "Wikipedia: Russell, New Zealand",
+        "url": "https://en.wikipedia.org/wiki/Russell,_New_Zealand"
+      },
+      {
+        "label": "NZ History: Kororāreka",
+        "url": "https://nzhistory.govt.nz/page/kororareka"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "te-paki-sand-dunes",
+    "name": "Te Paki sand dunes",
+    "region": "Far North",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Te Paki Stream Road car park",
+      "lat": -34.5242,
+      "lon": 172.7733
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Sandboarding down the dunes. Boards from a caravan at the car park in summer or from places signposted on the way up."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Running up the dunes is brutal and good. Down Te Paki Stream to Ninety Mile Beach is about 3 km."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 2,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Sand dunes up there to boost down.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. Board hire is pay on the day; Lonely Planet quoted about $15 but that's not current."
+    },
+    "summary": "Huge dunes at the end of Te Paki Stream Road near Cape Reinga, where you climb up and slide down on a board. These are the ones people go up north to board; do it the same day as Cape Reinga.",
+    "highlights": [
+      "Boarding the big dunes at the end of the road",
+      "Te Paki Stream out to Ninety Mile Beach",
+      "Cape Reinga lighthouse, 20 minutes up SH1",
+      "Te Werahi Beach and the cape walks"
+    ],
+    "history": "The dunes are part of the Te Paki Recreation Reserve, land of Ngāti Kuri at the top of the island. Cape Reinga (Te Rerenga Wairua) is where spirits leave for Hawaiki, so the far north matters a lot to Māori. Your friend may have meant the dunes at Mangawhai Heads, but that sandspit is a fenced wildlife refuge for fairy terns, not a boarding spot.",
+    "logistics": "Turn off SH1 onto Te Paki Stream Road and follow it 3 km to the end. Use the car park, don't drive on the dunes. Te Paki Stream past the car park is 4WD only and runs out to Ninety Mile Beach; rental and insurance conditions usually exclude beach driving, and the sand is soft. Lock the car, there are thefts. Toilets at the car park. No dogs. Nearest supplies at Pukenui or Houhora. DOC campsite at Tapotupotu Bay near the cape.",
+    "hazards": "Boards get very fast on the long steep faces. DOC says people have been badly hurt and one has died. Don't ride faces that run out into the stream where 4WDs drive. Soft sand and heat with no shade.",
+    "season": "Busy over the holidays with tour buses. Sand is hot in the afternoon, so go early.",
+    "links": [
+      {
+        "label": "DOC: Te Paki sand dunes",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/te-paki-sand-dunes/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "mangawhai-heads-cliffs",
+    "name": "Mangawhai Heads and the Cliffs Walkway",
+    "region": "Northland",
+    "island": "north",
+    "shape": "loop",
+    "start": {
+      "name": "Mangawhai Heads surf beach car park",
+      "lat": -36.0814,
+      "lon": 174.5981
+    },
+    "distanceKm": 7.3,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Loop: up the cliffs walkway and back along the beach through the rock arch. Time it for low tide."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Good short coastal run with a steep climb on to the cliffs. Same tide timing."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 2,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Loved Mangawhai.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book."
+    },
+    "summary": "Surf beach town an hour and a half north of Auckland with a cliff-top walkway that comes back along the sand. Swim, surf and do the loop in a morning.",
+    "highlights": [
+      "Mangawhai Heads surf beach",
+      "Cliff-top views up to Bream Tail and Bream Head",
+      "The rock arch at the far end of the beach",
+      "Mangawhai Sandspit, a fairy tern refuge"
+    ],
+    "history": "The walkway is on the Te Araroa route, which comes down the coast here from Bream Tail. The sandspit is one of the last breeding sites of the tara iti (fairy tern), the rarest bird breeding in New Zealand, so it's fenced and wardened in summer.",
+    "logistics": "Start from the car park at the end of Wintle Street, Mangawhai Heads. Beach to the walkway sign is about 1.2 km, 20 minutes. The track crosses private farmland, so stay on it. No drinking water on the walk. DOC says to start 2 to 3 hours before low tide if you want the beach leg back. Te Araroa continues south to Pākiri Beach if you want a longer coast walk.",
+    "hazards": "The beach below the arch is impassable at high tide; if water is surging through the arch, come back over the cliffs. Rips on the surf beach, swim between the flags. Stay out of the fenced bird areas on the spit.",
+    "season": "Surf beach patrolled in summer. Busy with Aucklanders between Christmas and mid January.",
+    "links": [
+      {
+        "label": "DOC: Mangawhai Cliffs Walkway",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/waipu-area/things-to-do/mangawhai-cliffs-walkway/"
+      },
+      {
+        "label": "Herenga ā Nuku: Mangawhai Cliffs Walkway",
+        "url": "https://www.herengaanuku.govt.nz/track/mangawhai-cliffs-walkway/pdfPreview"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        373544381,
+        200404432,
+        879124066,
+        879124067
+      ]
+    }
+  },
+  {
+    "id": "hot-water-beach-cathedral-cove",
+    "name": "Hot Water Beach and Cathedral Cove",
+    "region": "Coromandel",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Hahei Visitor Car Park",
+      "lat": -36.8449,
+      "lon": 175.8045
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Cathedral Cove walk is 5 km return from the Grange Road track start, plus about 30 minutes each way if you walk from the Hahei car park. Then 10 minutes' drive to Hot Water Beach for low tide."
+      },
+      {
+        "mode": "kayak",
+        "days": 1,
+        "note": "Guided sea kayak trips from Hahei beach to the cove; boat trips run from Whitianga and Hahei."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Run from Hahei to the cove and back early before the crowds."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 1,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Loves everything on the Coromandel: Hot Water Beach, Cathedral Cove, Whitianga.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book for the walk. Kayak and boat trips are worth booking a day or two ahead in January."
+    },
+    "summary": "Walk to Mautohe Cathedral Cove's arch in the morning, then dig a hot pool in the sand at Hot Water Beach either side of low tide. The classic Coromandel day, best done from a base at Hahei or Whitianga.",
+    "highlights": [
+      "The arch at Mautohe Cathedral Cove",
+      "Te Whanganui-A-Hei marine reserve, snorkelling at the coves",
+      "Digging your own hot pool at Hot Water Beach",
+      "Whitianga harbour and the passenger ferry to Ferry Landing"
+    ],
+    "history": "Hahei and the coast round to Whitianga are Ngāti Hei land. Cook anchored in Mercury Bay in 1769 to watch the transit of Mercury, which is where the bay's name comes from. Storm damage in 2023 shut the cove track for almost two years, and slips in January 2026 shut it again for a few weeks.",
+    "logistics": "No parking at the Grange Road track start. Park at the Hahei Visitor Car Park (free) and take the summer shuttle or walk up. There's also a paid car park on Lees Road with a 30 to 40 minute farm-track walk in. Hot Water Beach is 10 minutes' drive south: paid parking by the beach shop, free car parks further back. Hot water comes up through the sand near the rocks; go within two hours either side of low tide and bring a spade or hire one locally. Check a tide table before you go offline.",
+    "hazards": "Rockfall and slips on the cove track and beach; DOC can shut it after heavy rain. Hot Water Beach has strong rips and people drown there, so don't swim off it. The water in the sand can be hot enough to scald.",
+    "season": "Packed between Christmas and the end of January. Go at first light for the cove. Low tide timing decides the Hot Water Beach part.",
+    "links": [
+      {
+        "label": "DOC: Cathedral Cove walk",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/hahei-area/tracks/cathedral-cove-walk/"
+      },
+      {
+        "label": "TCDC: Cathedral Cove parking",
+        "url": "https://www.tcdc.govt.nz/cathedral-cove-parking"
+      },
+      {
+        "label": "DOC: Cathedral Cove reopening, Jan 2026",
+        "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/mautohe-cathedral-cove-to-reopen-caution-urged/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "northern-coromandel-walkway",
+    "name": "Northern Coromandel: Fletcher Bay to Stony Bay",
+    "region": "Coromandel",
+    "island": "north",
+    "shape": "loop",
+    "start": {
+      "name": "Fletcher Bay campsite",
+      "lat": -36.4774,
+      "lon": 175.3917
+    },
+    "distanceKm": 18,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 2,
+        "note": "Grade 5 mountain bike track (8 km, steep and slippery) one way and the coastal walkway (about 10 km) the other, as a loop. Drive up and camp the night before."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Coastal walkway 20 km return, about 7 hours, from either end."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Walkway out and back is a good 20 km run on easy gradients, with one steep bit at Poley Bay."
+      },
+      {
+        "mode": "drive",
+        "days": 1,
+        "note": "The gravel loop north of Coromandel town via Colville and Port Jackson is a day out in itself."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 2,
+    "load": 3,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Loves the bays north of Coromandel town.",
+    "booking": {
+      "required": true,
+      "note": "Fletcher Bay, Port Jackson and Stony Bay are DOC campsites, book on the DOC site. Summer holidays fill early. No booking for the track itself."
+    },
+    "summary": "Gravel road to the top of the Coromandel, a night at Fletcher Bay, then a loop on the old bridle path between Fletcher Bay and Stony Bay with the mountain bike track as the other half. Remote bays with no shops.",
+    "highlights": [
+      "Port Jackson and Fletcher Bay beaches",
+      "Views to Aotea Great Barrier and Cuvier islands",
+      "Historic shepherd's hut above Poley Bay",
+      "Coromandel Coastal Walkway along the cliffs",
+      "Colville store, the last shop"
+    ],
+    "history": "The walkway follows a bridle path early settlers cut to link the two bays. The farm park around Cape Colville is run by DOC.",
+    "logistics": "Coromandel town to Colville is 31 km. From there Port Jackson Road is 30 km of gravel to Fletcher Bay; Port Charles Road is 20 km to Stony Bay. The roads don't join at the top, so ride the loop rather than shuttling a car. Colville store is the last fuel and food. The MTB track starts at Stony Bay campsite (orange triangles), about 1.5 hours climbing to the top. Patchy phone coverage. Swimming off the walkway is risky with submerged rocks.",
+    "hazards": "Slips: the January 2026 storms closed parts of the walkway north of Stony Bay and Port Charles, and parts of the repaired track are narrower near cliff edges. Heavy rain can close it again. The bike track is grade 5 and greasy when wet. Hot and exposed on the farmland, carry water.",
+    "season": "Check DOC alerts for the walkway and for whether Stony Bay campsite has reopened (it was still shut in February 2026 over water supply and road damage; Fletcher Bay reopened then). Very busy over Christmas and New Year.",
+    "links": [
+      {
+        "label": "DOC: Coromandel Walkway and mountain bike track",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/northern-coromandel/things-to-do/coromandel-walkway"
+      },
+      {
+        "label": "DOC: North Coromandel campsites reopen",
+        "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/north-coromandel-campsites-reopen-as-clean-up-continues/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        28748990,
+        335097757,
+        402608245,
+        440871466,
+        1479475246,
+        335097750,
+        154482103,
+        218925540
+      ]
+    }
+  },
+  {
+    "id": "pinnacles-kauaeranga",
+    "name": "The Pinnacles, Kauaeranga Valley",
+    "region": "Coromandel",
+    "island": "north",
+    "shape": "loop",
+    "start": {
+      "name": "Kauaeranga Valley road end car park",
+      "lat": -37.066,
+      "lon": 175.668
+    },
+    "distanceKm": 15,
+    "climbM": null,
+    "highPointM": 759,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Up Webb Creek to Pinnacles Hut (6 km, about 3 hours), Pinnacles summit for sunset or sunrise (40 minutes from the hut), down the Billygoat Track the next day."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Whole loop in a day. DOC times are 6 to 9.5 hours walking, much less running, but the ladders near the top slow you down."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 2,
+    "load": 3,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Great walk, can do it in a day or overnight.",
+    "booking": {
+      "required": true,
+      "note": "Pinnacles Hut (80 bunks, warden all the time) and the Dancing Camp campsite must be booked online, all year, no walk-ins. 1 Dec to 29 Feb the hut is $38 a night on weekdays, $40 at weekends. Bookings are open to June 2027. Summer weekends fill well ahead; same-day booking is possible online until 8 pm if there's space."
+    },
+    "summary": "Old kauri loggers' packhorse track up to a big hut, then iron ladders and rungs to a rocky summit with views across the whole peninsula. Do it as an overnight to catch sunrise from the top.",
+    "highlights": [
+      "Pinnacles summit (759 m) at sunrise",
+      "Hand-cut stone steps on the old packhorse track",
+      "Kauri driving dams, including the Dancing Camp and Billygoat dams",
+      "Billygoat Falls on the way down"
+    ],
+    "history": "From the 1870s to the 1920s the Kauaeranga Valley was logged for kauri. Loggers cut steps and a packhorse track to reach the bush and built timber dams that were tripped to flush logs down the valley. Pinnacles Hut sits near the old Dancing Camp, where the bushmen lived.",
+    "logistics": "From Thames take Kauaeranga Valley Road. The Kauaeranga Visitor Centre is about 13 km in; the road carries on 9 km (partly gravel) to the road end car park. Several DOC campsites along the valley road. Hut has gas cookers, a fire, cold shower, solar lighting. Water at the hut is limited, so carry 2 to 3 litres. No dogs. No bikes on the track. Check in from 2 pm, out by 9 am.",
+    "hazards": "Several unbridged streams that can be dangerous in or after heavy rain; the Cookson Kauri Walk is the wet weather alternative. Ladders and exposed rock at the summit. Slippery steps.",
+    "season": "Peak hut season with peak prices. Hot and humid in the bush, start early.",
+    "links": [
+      {
+        "label": "DOC: Kauaeranga Kauri Trail (Pinnacles Walk)",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/things-to-do/kauaeranga-kauri-trail"
+      },
+      {
+        "label": "DOC: Pinnacles Hut booking",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/things-to-do/pinnacles-hut/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        29987283,
+        632669864,
+        632669866,
+        632669868,
+        632669870,
+        29987531,
+        29987532,
+        29987533,
+        29987535,
+        29987536
+      ]
+    }
+  },
+  {
+    "id": "whangamata",
+    "name": "Whangamatā",
+    "region": "Coromandel",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Whangamatā",
+      "lat": -37.2063,
+      "lon": 175.872
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Surf, swim, beach day."
+      },
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Wentworth Valley in Coromandel Forest Park, just south of town, has a DOC campsite and a walk up to Wentworth Falls."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Loves everything on the Coromandel, Whangamatā included.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. Wentworth Valley DOC campsite is bookable."
+    },
+    "summary": "East coast surf town with a long beach and a well-known bar break at the harbour mouth. A beach stop between Waihī and the Hahei side of the peninsula.",
+    "highlights": [
+      "Whangamatā surf beach and the bar",
+      "Hauturu (Clark) Island, wadeable at low tide",
+      "Wentworth Valley walk and campsite"
+    ],
+    "history": "Whangamatā was a timber and gold district before it turned into a holiday town.",
+    "logistics": "SH25, about 30 minutes north of Waihī. Supermarket and fuel. Freedom camping is limited and enforced in summer; use the holiday parks or Wentworth Valley.",
+    "hazards": "Rips near the harbour mouth. Swim between the flags.",
+    "season": "Fills right up over New Year. Quieter from late January.",
+    "links": [
+      {
+        "label": "Wikipedia: Whangamatā",
+        "url": "https://en.wikipedia.org/wiki/Whangamat%C4%81"
+      },
+      {
+        "label": "DOC: Coromandel Forest Park",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "mount-maunganui",
+    "name": "Mount Maunganui (Mauao)",
+    "region": "Bay of Plenty",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Main Beach, Mount Maunganui",
+      "lat": -37.6313,
+      "lon": 176.1785
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": 232,
+    "modes": [
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Mauao summit and base track runs, if they've reopened. The base track is 3.4 km flat; the summit is 232 m up."
+      },
+      {
+        "mode": "other",
+        "days": 2,
+        "note": "Beach, surf, the hot salt water pools at the foot of the mount."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 2,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Visiting a friend here, dates flexible.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. Sort dates with the friend."
+    },
+    "summary": "Beach town on a spit under Mauao, the old volcanic dome at the harbour mouth. Surf beach on one side, harbour on the other, and normally a summit walk everyone does. Staying with a friend.",
+    "highlights": [
+      "Mauao summit walk (232 m), when open",
+      "Main Beach surf",
+      "Moturiki (Leisure Island) blowhole",
+      "Mount Hot Pools",
+      "Pāpāmoa Hills for a longer run inland"
+    ],
+    "history": "Mauao is a rhyolite dome about 4 million years old, a sacred maunga for Ngāti Ranginui, Ngāi Te Rangi and Ngāti Pūkenga, who own it as a historic reserve run with Tauranga City Council. The name means caught by the light of day: in the story the hill was being dragged to the sea by patupaiarehe and the sun rose before they finished. On 22 January 2026 heavy rain set off 42 slips on it, and one above the Beachside Holiday Park killed six people.",
+    "logistics": "All Mauao tracks have been shut since the January 2026 slips. In late November 2026 the council was talking about a partial reopening of the 4WD and stairs summit tracks and part of the base track from around 20 December, with no date agreed. Check the council's Mauao landslide page when you've got signal. If it's still shut, run the beach or head to Pāpāmoa Hills.",
+    "hazards": "Rips on the surf beach. Landslide zones on Mauao; stay out of anything fenced or closed.",
+    "season": "One of the busiest towns in the country between Christmas and mid January. Book nothing, but expect traffic.",
+    "links": [
+      {
+        "label": "Tauranga City Council: Mauao landslide",
+        "url": "https://www.tauranga.govt.nz/mauao-landslide"
+      },
+      {
+        "label": "1News: partial Mauao reopening discussed, Nov 2026",
+        "url": "https://www.1news.co.nz/2026/11/26/partial-mauao-reopening-discussed-10-months-after-deadly-slip/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "raglan-karioi",
+    "name": "Raglan, Mt Karioi and Wairēinga falls",
+    "region": "Waikato",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Raglan",
+      "lat": -37.7998,
+      "lon": 174.8682
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": 756,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Karioi Track from Te Toto Gorge car park: steady climb with chains and ladders to a lookout, then an hour along the ridge to the 756 m summit. Back the same way, or over to the Wairake Track with a car at the other end."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Karioi up and back is a good hill run, but the chains and mud slow it down."
+      },
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Surf lessons or hire at Ngarunui Beach; the point breaks at Manu Bay and Whale Bay are for good surfers."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 2,
+    "load": 2,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Cute beachy surf town.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book."
+    },
+    "summary": "Small surf town on a harbour on the west coast, famous for its long left-hand point breaks. Climb Mt Karioi for the view down the coast to Taranaki, and stop at the Wairēinga falls on the way in from Hamilton.",
+    "highlights": [
+      "Manu Bay and Whale Bay point breaks",
+      "Ngarunui Beach",
+      "Mt Karioi summit (756 m), views to Taranaki on a clear day",
+      "Wairēinga / Bridal Veil Falls, 55 m",
+      "Raglan wharf and the harbour"
+    ],
+    "history": "Whāingaroa harbour is Ngāti Māhanga and Tainui country. Manu Bay got famous after it was filmed for The Endless Summer in 1966. From Raglan, Karioi's outline is known as the sleeping lady.",
+    "logistics": "Karioi: from Raglan take Wainui Road then Whaanga Road to Te Toto Gorge car park, 13.5 km, the last 4 km gravel. DOC has no maintained track past the lookout on the Te Toto side, so the summit stretch is rougher. Little water on the mountain in summer, carry it. Wairēinga: off SH23 via Te Mata Road and Kawhia Road, 10 minutes to the top of the falls and 10 more down steps to the base. Swimming at the base isn't safe, water quality is poor.",
+    "hazards": "Karioi tracks get very muddy, with cliff edges near the informal routes past the lookout. Strong currents at the point breaks; Ngarunui is the patrolled beach. Raglan roads can close after storms.",
+    "season": "Busy in January. Summer swell is often small, better for learners.",
+    "links": [
+      {
+        "label": "DOC: Karioi Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/waikato/places/karioi-area/tracks/karioi-track/"
+      },
+      {
+        "label": "DOC: Wairake Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/waikato/places/karioi-area/tracks/wairake-track/"
+      },
+      {
+        "label": "DOC: Wairēinga / Bridal Veil Falls",
+        "url": "https://www.doc.govt.nz/waireinga"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "waihi-beach-orokawa",
+    "name": "Waihī Beach and Orokawa Bay",
+    "region": "Bay of Plenty",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Waihī Beach",
+      "lat": -37.4118,
+      "lon": 175.9432
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "North end of the beach over the headland to Orokawa Bay, about 45 minutes each way, with a side trip inland to William Wright Falls."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Long beach run plus the Orokawa headland track."
+      },
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Waihī town is the end of the Hauraki Rail Trail through Karangahake Gorge, 10 minutes inland."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Similar to Raglan, smaller.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book."
+    },
+    "summary": "Quiet 9 km surf beach at the top of the Bay of Plenty, with a bush headland walk to Orokawa Bay, an empty beach you can only get to on foot. Pairs with Karangahake Gorge the same day.",
+    "highlights": [
+      "Orokawa Bay, no road access",
+      "Pōhutukawa along the Orokawa track",
+      "William Wright Falls",
+      "Bowentown heads at the south end"
+    ],
+    "history": "There are old pā sites on the Bowentown heads at the south end. Waihī town inland grew around the Martha gold mine, still worked as an open pit in the middle of town.",
+    "logistics": "The Orokawa Bay track starts at the north end of Waihī Beach. Stream crossings on the falls side trip. Shops, fuel and a holiday park in town.",
+    "hazards": "The start of the track can be cut off at high tide or in a big swell. Don't do the falls track in heavy rain. Homunga Bay beyond Orokawa has been closed by slips; check before you go. Rips on the main beach.",
+    "season": "Busy over New Year but less than the Mount.",
+    "links": [
+      {
+        "label": "DOC: Orokawa Bay Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/orokawa-scenic-reserve/things-to-do/orokawa-bay-track/"
+      },
+      {
+        "label": "Western Bay council: Orokawa Scenic Reserve",
+        "url": "https://www.westernbay.govt.nz/recreation/walking-tracks-and-trails/orokawa-scenic-reserve"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "karangahake-gorge",
+    "name": "Karangahake Gorge and the Hauraki Rail Trail",
+    "region": "Hauraki",
+    "island": "north",
+    "shape": "outback",
+    "start": {
+      "name": "Karangahake Reserve car park",
+      "lat": -37.4221,
+      "lon": 175.7202
+    },
+    "distanceKm": 32,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Rail trail from Karangahake through Waikino to Waihī and back, 7 + 9 km each way, gentle gradient. Add Paeroa (8 km each way) for the whole gorge section."
+      },
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Windows Walk through the old mine tunnels and the Karangahake Gorge Historic Walkway along the river, with swims in the river holes."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Flat rail trail and the gorge walkway make an easy run with tunnels."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Cool to explore, lots of water holes.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. The Goldfields Railway between Waikino and Waihī takes bikes if you want to ride one way."
+    },
+    "summary": "Gold mining gorge on the road between Paeroa and Waihī. Ride the rail trail through the 1.1 km tunnel, walk the Windows track through the old mine workings, and swim in the river.",
+    "highlights": [
+      "The 1.1 km rail tunnel, lit, but take a light",
+      "Windows Walk through tunnels cut into the cliff",
+      "Victoria Battery ruins at Waikino",
+      "Owharoa Falls",
+      "Swimming holes in the Ohinemuri and Waitawheta rivers"
+    ],
+    "history": "Gold was found at Karangahake in 1875 and the gorge filled with mines, tramways and stamping batteries; the Victoria Battery at Waikino was one of the biggest in the country. The railway through the gorge closed in 1978 and the formation is now part of the Hauraki Rail Trail, one of the NZ Cycle Trail Great Rides.",
+    "logistics": "Car park off SH2 at Karangahake, with toilets. Dickey Flat DOC campsite is up the Waitawheta valley, reached on foot via the Windows Walk when the lower Crown Track is shut. Waikino has a café and the railway station. Bike shuttles and hire run from Paeroa and Waihī.",
+    "hazards": "The gorge was hit hard by storms in 2026, with flooding through the Windows Walk tunnel. The Crown Tramway has a long-term slip closure and the lower Crown Track shuts when heavy rain is forecast. Tunnels are dark, bring a head torch. Rivers rise fast after rain.",
+    "season": "Check DOC alerts and the Hauraki Rail Trail status page; there have been tunnel closures for roadworks in the past. Busy at weekends and holidays.",
+    "links": [
+      {
+        "label": "NZ Cycle Trail: Hauraki Rail Trail",
+        "url": "https://www.nzcycletrail.com/trails/hauraki-rail-trail/"
+      },
+      {
+        "label": "DOC: Karangahake Windows Walk",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/kaimai-mamaku-conservation-park/things-to-do/tracks/karangahake-windows-walk/"
+      },
+      {
+        "label": "DOC: Karangahake Gorge Historic Walkway",
+        "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/kaimai-mamaku-conservation-park/things-to-do/tracks/karangahake-gorge-historic-walkway"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 8316766
+    }
+  },
+  {
+    "id": "ohope",
+    "name": "Ōhope",
+    "region": "Bay of Plenty",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Ōhope Beach, west end car park",
+      "lat": -37.9631,
+      "lon": 177.0348
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Surf the beach break and swim."
+      },
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Ōtarawairere Bay walk over the headland from the west end, and the coastal track towards Whakatāne."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "11 km of beach to run."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Good little surf spot.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book."
+    },
+    "summary": "Long, quiet surf beach over the hill from Whakatāne, with Ōhiwa Harbour behind it. Good stop on the way round to Gisborne.",
+    "highlights": [
+      "Ōhope Beach",
+      "Ōtarawairere Bay, walk-in only",
+      "Ōhiwa Harbour",
+      "Whakaari / White Island on the horizon"
+    ],
+    "history": "Ōhope is Ngāti Awa land; the Kohi Point headland between Ōhope and Whakatāne has pā sites and a walkway. Whakaari offshore erupted in December 2019, killing 22 people, and tours there have stopped.",
+    "logistics": "Over the hill from Whakatāne, 10 minutes. Supplies in Whakatāne. Holiday parks at both ends of the beach. Ōtarawairere Bay is reached by a track from the west end and is cut off near high tide.",
+    "hazards": "Rips. Ōtarawairere access is tidal.",
+    "season": "Busy over New Year, otherwise quiet.",
+    "links": [
+      {
+        "label": "Wikipedia: Ōhope",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Chope"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "rotorua-wai-ariki",
+    "name": "Rotorua and Wai Ariki hot springs",
+    "region": "Rotorua",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Wai Ariki Hot Springs car park",
+      "lat": -38.1324,
+      "lon": 176.256
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 2,
+        "note": "Wai Ariki spa, the luge, the Redwoods treewalk, geothermal parks."
+      },
+      {
+        "mode": "mtb",
+        "days": 2,
+        "note": "Whakarewarewa Forest trails are right on the edge of town; see the separate Whakarewarewa Forest item."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 2,
+    "load": 1,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Lots of adventure tourism. Wai Ariki spa is pricey but good; luge and redwoods too.",
+    "booking": {
+      "required": true,
+      "note": "Book Wai Ariki online for a time slot. The listed price for the two-hour Restorative Journey is about $175 (16+); check before you go. Luge and treewalk are pay on the day."
+    },
+    "summary": "Geothermal town on a lake, full of steam, sulphur smell and things to pay for. Worth two days: ride Whakarewarewa Forest, then soak at Wai Ariki on the lakefront.",
+    "highlights": [
+      "Wai Ariki hot springs on the lakefront",
+      "Skyline gondola and luge on Mt Ngongotahā",
+      "Redwoods Treewalk in the Whakarewarewa Forest",
+      "Steaming vents in Kuirau Park, free",
+      "Te Puia and Pōhutu geyser"
+    ],
+    "history": "Rotorua is Te Arawa land; Te Arawa have hosted visitors to the hot springs since the 1800s. The Pink and White Terraces at Lake Rotomahana were the big attraction until Mt Tarawera erupted in 1886 and buried them. Wai Ariki opened in 2023 on Te Arawa land on the lakefront.",
+    "logistics": "Wai Ariki is on the lakefront by the city centre, with its own car park. Summer hours 9 am to 8.30 pm last entry, closed Christmas Day. Robe, towel and locker included. Supermarkets, bike shops and fuel in town. The Whakarewarewa Forest MTB trails are 5 minutes from the centre.",
+    "hazards": "Don't leave paths in geothermal areas, the ground is thin and boiling. Don't put your head under in natural hot pools (amoebic meningitis).",
+    "season": "School holiday crowds through January. Book Wai Ariki a few days ahead.",
+    "links": [
+      {
+        "label": "NZ tourism: Wai Ariki Hot Springs",
+        "url": "https://www.newzealand.com/int/plan/business/wai-ariki-hot-springs-spa/"
+      },
+      {
+        "label": "Wikipedia: Rotorua",
+        "url": "https://en.wikipedia.org/wiki/Rotorua"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "kinloch-w2k-k2k",
+    "name": "Kinloch trails: W2K and K2K",
+    "region": "Taupō",
+    "island": "north",
+    "shape": "outback",
+    "start": {
+      "name": "Kinloch Marina",
+      "lat": -38.664,
+      "lon": 175.9222
+    },
+    "distanceKm": 46,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "W2K from Kinloch to Whakaipo Bay and back (14 km each way, grade 3), then K2K to Kawakawa Bay and back (about 9 km each way). Add the Headland Loop off the W2K (9.5 km, about 6 km in) for the best views."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Either trail out and back is a good trail run; K2K is the shorter one."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 3,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Cool to explore.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. Water taxis from Taupō or Kinloch run to Kawakawa Bay for one-way rides."
+    },
+    "summary": "Flowy singletrack along the northern shore of Lake Taupō from the village of Kinloch, part of the Great Lake Trails. Ride the W2K with the Headland Loop for lake views, then the K2K out to Kawakawa Bay for a swim.",
+    "highlights": [
+      "Headland Loop lookout over the lake to the Tongariro volcanoes",
+      "Kawakawa Bay, no road access",
+      "Whakaipo Bay swim",
+      "Kinloch village and marina"
+    ],
+    "history": "The Great Lake Trails cross Ngāti Tūwharetoa land; the iwi owns the lake bed and much of the shore. Lake Taupō fills the caldera of the Ōruanui and Hatepe eruptions, the latter around 232 AD one of the largest of the last 5,000 years.",
+    "logistics": "Kinloch is 20 km from Taupō. Start at the marina; W2K can also be ridden from the Whakaipo Bay end, off Mapara Road. Kinloch has a store and a café but limited supplies, shop in Taupō. Water taxis can drop you at Kawakawa Bay. Bikes are welcome; check dog rules locally.",
+    "hazards": "Dry, dusty and hot in summer with little shade on the climbs. Exposed drops on parts of the Headland Loop.",
+    "season": "Trails are rideable all summer. The beaches are busy with boats over New Year.",
+    "links": [
+      {
+        "label": "Love Taupō: W2K Trail",
+        "url": "https://www.lovetaupo.com/en/scenic-attractions/w2k-trail-great-lake-trails/"
+      },
+      {
+        "label": "Trailforks: W2K",
+        "url": "https://www.trailforks.com/trails/w2k/"
+      },
+      {
+        "label": "Trailforks: K2K",
+        "url": "https://trailforks.com/trails/k2k"
+      },
+      {
+        "label": "DOC: Kawakawa Bay tracks",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-area/things-to-do/kawakawa-bay-tracks/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        265244131,
+        265244130,
+        131582730,
+        87914612,
+        558244795,
+        288668480,
+        265313871,
+        288668475,
+        288668478,
+        288668479,
+        131583508,
+        131582741,
+        144204301,
+        1060915306,
+        1060915305,
+        334282165,
+        334282167,
+        334282166,
+        334282168,
+        1037782843
+      ]
+    }
+  },
+  {
+    "id": "tongariro-northern-circuit",
+    "name": "Tongariro Northern Circuit",
+    "region": "Tongariro",
+    "island": "north",
+    "shape": "oneway",
+    "start": {
+      "name": "Mangatepopo car park",
+      "lat": -39.1449,
+      "lon": 175.5808
+    },
+    "end": {
+      "name": "Whakapapa Village visitor centre",
+      "lat": -39.2014,
+      "lon": 175.5402
+    },
+    "distanceKm": 35.5,
+    "climbM": null,
+    "highPointM": 1868,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 3,
+        "note": "Mangatepopo to Oturere Hut over Red Crater and the Emerald Lakes, Oturere to Waihohonu, Waihohonu to Whakapapa past the Tama Lakes. Two nights."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Fast and fit people can do it in a long day; DOC says each day is 8 hours plus if done in two."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 3,
+    "load": 4,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "Highly recommend the Northern Circuit.",
+    "booking": {
+      "required": true,
+      "note": "Great Walk: huts and campsites must be booked all year, penalty or turned away otherwise. Great Walk season 23 Oct to 30 Apr. NZ adult rates: hut $44 a night, campsite $19 (international $66 and $28; take your NZ passport for the NZ rate). Bookings for 2026/27 opened in May 2026, so summer nights are likely gone; look for cancellations, weekdays are easiest."
+    },
+    "summary": "Two or three days around Ngāuruhoe across volcanic desert, craters and the Emerald Lakes. For 2026/27 it runs one way from Mangatepopo to Whakapapa because the Whakapapa to Mangatepopo section is closed after the 2025 fire.",
+    "highlights": [
+      "Red Crater (1,868 m), the high point",
+      "Emerald Lakes and Blue Lake",
+      "Oturere valley lava fields",
+      "Old Waihohonu Hut (1904), the oldest in the park",
+      "Tama Lakes side trip"
+    ],
+    "history": "Tongariro was gifted to the Crown by Ngāti Tūwharetoa paramount chief Te Heuheu Tūkino IV in 1887 to protect it, and became New Zealand's first national park. It's a dual World Heritage site, for its volcanoes and its cultural meaning. Two fires in late 2025 burnt large areas and a 10-year rāhui covers the burnt ground. Oturere Hut is being replaced.",
+    "logistics": "Park at Whakapapa Village, get a free overnight parking permit from the visitor centre, and take a shuttle to Mangatepopo; Mangatepopo parking is limited to 4 hours in season. Huts have gas cookers in season but no cooking gear. No bikes or dogs. Ngāti Tūwharetoa ask you not to climb Ngāuruhoe or Tongariro summits, not to swim in the lakes and not to touch the waterways. Treat water.",
+    "hazards": "Alpine weather can turn fast, with strong wind on Red Crater. Steep loose scree down from Emerald Lakes. Active volcanoes; eruptions are possible. Little or no phone coverage, none at Waihohonu. Stay on the track in the burnt area.",
+    "season": "Peak season. Snow is usually gone by late December but can fall any month. Check DOC's volcanic and weather advisories; shuttles don't run on bad days.",
+    "links": [
+      {
+        "label": "DOC: Tongariro Northern Circuit",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-northern-circuit/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 173345
+    }
+  },
+  {
+    "id": "tongariro-alpine-crossing",
+    "name": "Tongariro Alpine Crossing",
+    "region": "Tongariro",
+    "island": "north",
+    "shape": "oneway",
+    "start": {
+      "name": "Mangatepopo car park",
+      "lat": -39.1449,
+      "lon": 175.5808
+    },
+    "end": {
+      "name": "Ketetahi car park",
+      "lat": -39.0736,
+      "lon": 175.6639
+    },
+    "distanceKm": 19.4,
+    "climbM": 800,
+    "highPointM": 1868,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "7 to 8 hours Mangatepopo to Ketetahi."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Popular as a run; start on the first shuttle to beat the crowds."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 3,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "For a day hike, the Tongariro Crossing.",
+    "booking": {
+      "required": true,
+      "note": "Walker booking with DOC is free and strongly recommended; shuttles need it. Book a shuttle from National Park Village, Tūrangi, Ohakune or Taupō, or use the private car park off SH46 near Ketetahi that includes a shuttle to the start. Shuttles run late October to mid May."
+    },
+    "summary": "The famous one-day crossing between Tongariro and Ngāuruhoe, up past Red Crater to the Emerald Lakes and down the long north side to Ketetahi. Busy, but it's busy because it's that good.",
+    "highlights": [
+      "Red Crater (1,868 m)",
+      "Emerald Lakes",
+      "Blue Lake",
+      "South Crater",
+      "Views over Lake Taupō on the way down"
+    ],
+    "history": "Ngāti Tūwharetoa gifted the peaks to the Crown in 1887 to protect them. The mountains are tapu: in the story Tongariro fought Taranaki, who fled west. Fires in late 2025 burnt large areas and a 10-year rāhui covers them. Manaaki Rangers from the iwi greet walkers at the start in season.",
+    "logistics": "Parking at Mangatepopo is limited to 4 hours from Labour Weekend to mid May, so you can't leave a car there. Ketetahi road end has 5 spaces. Take a shuttle. Mangatepopo and Ketetahi roads are gravel. Toilets every 1 to 2 hours. No treated water, carry 2 to 3 litres. No bikes. Don't swim in the lakes, touch streams or climb the peaks. No bins, carry out rubbish.",
+    "hazards": "Alpine weather; DOC issues hazardous weather advisories and shuttles don't run on those days. Unstable geothermal ground near the Emerald Lakes. Loose scree. Volcanic hazard. Long exposed descent in the sun.",
+    "season": "Peak season. Very crowded on fine days in January, pick a weekday and go early.",
+    "links": [
+      {
+        "label": "DOC: Tongariro Alpine Crossing",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/"
+      },
+      {
+        "label": "DOC: Getting there and parking",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/getting-there"
+      },
+      {
+        "label": "DOC: Crossing booking form",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing-bookings/booking-form"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 104369
+    }
+  },
+  {
+    "id": "tama-lakes",
+    "name": "Tama Lakes",
+    "region": "Tongariro",
+    "island": "north",
+    "shape": "outback",
+    "start": {
+      "name": "Whakapapa Village visitor centre",
+      "lat": -39.2014,
+      "lon": 175.5402
+    },
+    "distanceKm": 17.6,
+    "climbM": null,
+    "highPointM": 1440,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Out and back from Whakapapa past Taranaki Falls, 5 to 6 hours. The Upper Tama viewpoint is a steeper unformed side trip, 1.5 hours return from the junction."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Good half-day trail run with no shuttle needed."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 3,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Tama Lakes is a good day hike.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book, and no shuttle needed."
+    },
+    "summary": "Out and back from Whakapapa across the tussock to two crater lakes on the saddle between Ruapehu and Ngāuruhoe. Quieter than the Crossing and you start from the car.",
+    "highlights": [
+      "Taranaki Falls (20 m)",
+      "Lower Tama Lake",
+      "Upper Tama Lake viewpoint, looking straight at Ngāuruhoe",
+      "Ruapehu all the way"
+    ],
+    "history": "Same national park as the Crossing, gifted by Ngāti Tūwharetoa in 1887. The Tama Lakes fill old explosion craters.",
+    "logistics": "Starts on the Taranaki Falls track about 100 m below the visitor centre on Ngauruhoe Place, Whakapapa Village. Toilet near the junction with the Northern Circuit. No water on the track, carry it. No bikes in the park. Skip this if you're doing the Northern Circuit; its last day passes the Tama Lakes junction.",
+    "hazards": "Exposed saddle, strong wind at the upper viewpoint. Weather turns quickly. Lakes are tapu, don't swim.",
+    "season": "Fine all summer. Much quieter than the Crossing.",
+    "links": [
+      {
+        "label": "DOC: Tama Lakes Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tama-lakes-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        1030530478,
+        1030530479,
+        274708273,
+        274708265,
+        274191569,
+        274191570,
+        274191537,
+        274191538,
+        274191534,
+        274191533,
+        37627329,
+        37627327,
+        37753252
+      ]
+    }
+  },
+  {
+    "id": "pouakai-crossing",
+    "name": "Pouākai Crossing",
+    "region": "Taranaki",
+    "island": "north",
+    "shape": "oneway",
+    "start": {
+      "name": "North Taranaki Visitor Centre, North Egmont",
+      "lat": -39.2703,
+      "lon": 174.096
+    },
+    "end": {
+      "name": "Pouākai Crossing car park, Mangorei Road",
+      "lat": -39.2021,
+      "lon": 174.0574
+    },
+    "distanceKm": 19,
+    "climbM": null,
+    "highPointM": 1440,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "7.5 to 9.5 hours: North Egmont to Holly Hut (3 to 4 hours), the Ahukawakawa swamp, Pouākai tarns, Mangorei Road (2 hours down). Or make it two days with a night at Pouākai Hut for the tarns at dawn."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Good long trail run, lots of steps."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 3,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Great hiking in Taranaki if you get good weather.",
+    "booking": {
+      "required": false,
+      "note": "Day walk needs nothing. Pouākai Hut (rebuilt, reopened August 2025) must be booked online all year, no walk-ins; bookings are open to June 2027. Book a shuttle between Mangorei Road and North Egmont, or leave the 4x4 at Mangorei Road and get dropped at North Egmont."
+    },
+    "summary": "Day walk across the northern flank of Taranaki and over the Pouākai range, past the tarns where the mountain is reflected on a still day. The best day walk in Taranaki.",
+    "highlights": [
+      "Pouākai tarns with Taranaki reflected",
+      "Te Rere-o-Tahurangi (Bells) Falls side trip, 1 hour return",
+      "Ahukawakawa wetland",
+      "Pouākai Trig (1,440 m) side trip, 1.5 hours return",
+      "Holly Hut"
+    ],
+    "history": "In 2025 Taranaki Maunga was made a legal person under the Te Kāhui Tupua settlement with the eight Taranaki iwi, and the park is now Te Papa-Kura-o-Taranaki (formerly Egmont National Park). The springs along the track matter to the iwi; don't wash in them or walk through them.",
+    "logistics": "North Egmont car parking is limited until December 2026 while the new visitor centre is built; the centre is in a temporary building in the upper car park. No freedom camping at North Egmont; you can overnight at the Mangorei Road car park or Stratford Plateau. At Mangorei Road park in the public car park 200 m before the end; don't drive the gravel at the top. Less climbing if you walk it from the visitor centre end. No bikes or dogs.",
+    "hazards": "Rockfall at Boomerang Slip: cross one at a time without stopping. Unbridged streams; Minarapa Stream can be impassable after heavy rain. Weather on Taranaki changes very fast and the tops are exposed. Patches with no phone signal.",
+    "season": "Summer is the time, but it's all about the forecast. Wait for a clear, settled day.",
+    "links": [
+      {
+        "label": "DOC: Pouākai Crossing",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/things-to-do/tracks/pouakai-crossing/"
+      },
+      {
+        "label": "DOC: Pouākai Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/things-to-do/huts/pouakai-hut/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 17204365
+    }
+  },
+  {
+    "id": "taranaki-summit",
+    "name": "Taranaki Maunga summit climb",
+    "region": "Taranaki",
+    "island": "north",
+    "shape": "outback",
+    "start": {
+      "name": "North Taranaki Visitor Centre, North Egmont",
+      "lat": -39.2703,
+      "lon": 174.096
+    },
+    "distanceKm": 12.6,
+    "climbM": 1580,
+    "highPointM": 2518,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "6.3 km each way: 5 to 6 hours up past Tahurangi Lodge, the Puffer and the Lizard ridge into the crater, 3 to 4 hours down."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Fast hikers and runners do it quicker, but the scree and rock don't really run."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 2,
+    "load": 4,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Great hiking in Taranaki if you get good weather.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. Keep a spare day for the weather window."
+    },
+    "summary": "Big day straight up a near-perfect volcanic cone, 1,580 m of climbing on scree and rock to 2,518 m. Only on a fine, settled summer day.",
+    "highlights": [
+      "Crater and summit (2,518 m)",
+      "The Lizard rock ridge",
+      "Views over the whole of Taranaki to the Tongariro volcanoes"
+    ],
+    "history": "Taranaki is an ancestor to the eight iwi of Taranaki and since 2025 is a legal person in its own right. The iwi ask climbers to respect the summit: don't stand on the very top or leave anything there. In the story Taranaki fled west from Tongariro after losing a fight over Pīhanga.",
+    "logistics": "Start at North Egmont (936 m), up the Translator Road to Tahurangi Lodge. North Egmont parking is limited until December 2026 with visitor centre works. No water on the route, carry all you need. Set a turnaround time before you start. No bikes or dogs.",
+    "hazards": "Taranaki has one of the worst death tolls of any New Zealand mountain. Weather changes in minutes and cloud on the upper scree makes it easy to get lost. Ice can stay in the crater all summer; DOC's summer guidance still suggests checking whether you need an ice axe and crampons. Rockfall and loose scree.",
+    "season": "DOC treats December to April as the summer climbing season; outside it, snow means ice axe, crampons and alpine skills.",
+    "links": [
+      {
+        "label": "DOC: Taranaki Maunga summit climb",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/things-to-do/tracks/taranaki-maunga-summit-climb/"
+      },
+      {
+        "label": "DOC: Summit climb, December to April",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/things-to-do/tracks/taranaki-maunga-summit-climb/december-to-april"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 15765965
+    }
+  },
+  {
+    "id": "gisborne",
+    "name": "Gisborne",
+    "region": "Tairāwhiti",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Gisborne",
+      "lat": -38.6613,
+      "lon": 178.0206
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Surf Wainui and Makorori beaches just north of town."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Up Titirangi (Kaiti Hill) for the view over Poverty Bay."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "A bit out of the way, but worth it if you like the coast.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book."
+    },
+    "summary": "East coast town a long way from anywhere, with good surf beaches just north and the first sunrise in the country. Worth it as part of a coast drive round from Ōpōtiki or down to Napier.",
+    "highlights": [
+      "Wainui and Makorori surf beaches",
+      "Titirangi (Kaiti Hill) lookout",
+      "Tairāwhiti Museum",
+      "The coast road round East Cape (SH35)"
+    ],
+    "history": "Tūranganui-a-Kiwa was settled by the crews of the Horouta and Tākitimu waka. Cook's first landing in New Zealand was here in October 1769, and the first meetings went badly, with several Māori killed. He named it Poverty Bay because he couldn't get supplies.",
+    "logistics": "About 2.5 to 3 hours from Ōpōtiki through the Waioeka Gorge, or round East Cape on SH35 over a couple of days. Roads in Tairāwhiti were badly damaged by Cyclone Gabrielle in 2023; check NZTA for closures. Supermarkets and fuel in town.",
+    "hazards": "Rips on the surf beaches. Slow, slip-prone roads in and out.",
+    "season": "Hot and dry in summer. Rhythm and Vines festival brings crowds around New Year.",
+    "links": [
+      {
+        "label": "Wikipedia: Gisborne",
+        "url": "https://en.wikipedia.org/wiki/Gisborne,_New_Zealand"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "napier",
+    "name": "Napier",
+    "region": "Hawke's Bay",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Napier",
+      "lat": -39.4902,
+      "lon": 176.9178
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "bikepack",
+        "days": 1,
+        "note": "The Hawke's Bay Trails, an NZ Cycle Trail Great Ride, run flat along the coast and through the vineyards from Napier."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Marine Parade, or drive to Te Mata Peak at Havelock North for hill running and MTB trails."
+      },
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Art Deco town walk."
+      }
+    ],
+    "recommendedMode": "bikepack",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "A bit out of the way, but worth it if you like the coast.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book."
+    },
+    "summary": "Seaside town rebuilt in Art Deco after a 1931 earthquake, with flat bike trails out through the vineyards and Te Mata Peak nearby. Easy stop on the coast route south from Gisborne.",
+    "highlights": [
+      "Art Deco town centre",
+      "Marine Parade",
+      "Hawke's Bay Trails along the coast and through the vineyards",
+      "Te Mata Peak (399 m) at Havelock North",
+      "Cape Kidnappers gannet colony"
+    ],
+    "history": "Ahuriri is Ngāti Kahungunu land. On 3 February 1931 a magnitude 7.8 earthquake destroyed Napier and Hastings and killed 256 people; the seabed around Napier rose and became dry land. The town was rebuilt in the styles of the time, which is why it's all Art Deco.",
+    "logistics": "SH2 south from Gisborne, about 3 hours. Bike hire along the trails. Supermarkets, fuel, bike shops. Cyclone Gabrielle in 2023 damaged parts of the region; check trail status.",
+    "hazards": "Marine Parade beach is steep shingle with strong undertow; not a swimming beach.",
+    "season": "Hot and dry, the sunniest part of the North Island. Art Deco Festival is in February.",
+    "links": [
+      {
+        "label": "Wikipedia: Napier",
+        "url": "https://en.wikipedia.org/wiki/Napier,_New_Zealand"
+      },
+      {
+        "label": "NZ Cycle Trail: Hawke's Bay Trails",
+        "url": "https://www.nzcycletrail.com/trails/hawkes-bay-trails/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "wellington",
+    "name": "Wellington",
+    "region": "Wellington",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "Wellington",
+      "lat": -41.2888,
+      "lon": 174.7772
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 2,
+        "note": "Mākara Peak Mountain Bike Park (about 45 km of trails, free) in Karori, plus trails on Mt Victoria in town; see the separate Mākara Peak item."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Mt Victoria, the town belt and the south coast."
+      },
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Te Papa, cafés, Cuba Street."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 2,
+    "load": 2,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Straight vibes.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book in town. If you're crossing to the South Island, book the Interislander or Bluebridge ferry with the 4x4 well ahead; summer sailings fill."
+    },
+    "summary": "Small, windy capital squeezed between hills and the harbour, with good food, the national museum and mountain biking ten minutes from the centre. Also where the ferry to the South Island leaves.",
+    "highlights": [
+      "Mākara Peak MTB park",
+      "Mt Victoria lookout and trails",
+      "Te Papa, free",
+      "South coast and Red Rocks",
+      "Cuba Street"
+    ],
+    "history": "Te Whanganui-a-Tara is the harbour of Taranaki Whānui and earlier Ngāi Tara. The New Zealand Company settlers arrived in 1840, and Wellington became the capital in 1865 because it was central. An 1855 earthquake lifted the shoreline, which is why much of the waterfront is reclaimed land.",
+    "logistics": "Parking in the centre is tight; there are a few freedom camping spots at Evans Bay Marina. Mākara Peak car park is about 1 km down South Karori Road. The Remutaka Cycle Trail and Camp A Low Hum are both over the hill at Wainuiomata and the Wairarapa.",
+    "hazards": "Wind. Gales on the tops at Mākara Peak are common.",
+    "season": "Quiet between Christmas and mid January when the city empties. Calmer, warmer weather is more likely in February.",
+    "links": [
+      {
+        "label": "Wikipedia: Wellington",
+        "url": "https://en.wikipedia.org/wiki/Wellington"
+      },
+      {
+        "label": "Wellington City Council: Mākara Peak",
+        "url": "https://wellington.govt.nz/recreation/outdoors/parks-and-reserves/outer-green-belt-reserves/makara-peak-mountain-bike-park"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "mclaren-falls-glowworm-kayak",
+    "name": "Glow worm kayaking, Lake McLaren",
+    "region": "Bay of Plenty",
+    "island": "north",
+    "shape": "point",
+    "start": {
+      "name": "McLaren Falls bridge car park",
+      "lat": -37.8054,
+      "lon": 176.0449
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "kayak",
+        "days": 1,
+        "note": "Guided evening paddle up the lake at dusk into a narrow gorge lined with glow worms, back in the dark. Allow 2.5 to 3 hours."
+      }
+    ],
+    "recommendedMode": "kayak",
+    "days": 1,
+    "load": 1,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Mentioned glow worm kayaking.",
+    "booking": {
+      "required": true,
+      "note": "NZ Kayaker runs a self-drive trip for $79 a person, booked through Bookme; you meet the guide at McLarens Falls bridge and get the details by email after booking. Waimarino in Tauranga runs a similar tour with transport from their base, listed between $159 and $265. Cancel 48 hours ahead or more for a refund chance; no refund inside 24 hours. Summer evenings book up, so book a few days ahead."
+    },
+    "summary": "Paddle a calm hydro lake at dusk and into a narrow gorge where the walls are covered in glow worms. 15 minutes from Tauranga, so it fits with the stay at the Mount.",
+    "highlights": [
+      "Glow worms in the side gorge after dark",
+      "Lake McLaren at sunset",
+      "McLaren Falls by the bridge",
+      "McLaren Falls Park walks in daylight"
+    ],
+    "history": "Lake McLaren is a hydro lake on the Wairoa River inland from Tauranga, surrounded by the council-run McLaren Falls Park. Glow worms (titiwai) are the larvae of a fungus gnat, found only in New Zealand, that hang sticky threads to catch insects with their light.",
+    "logistics": "From Tauranga take SH29 towards Hamilton and turn off on McLaren Falls Road, about 15 minutes' drive. Car park by the bridge. Start times follow sunset: 7.30 pm in December, January and February, 7 pm in March. Bring a warm layer and a head torch for the walk back to the car.",
+    "hazards": "Cold water and paddling in the dark; stay with the guide. Don't touch the glow worms or shine lights at them.",
+    "season": "Late starts in summer because it doesn't get dark till after 8.30 pm. Fine in any weather but wind and heavy rain can cancel.",
+    "links": [
+      {
+        "label": "Bookme: NZ Kayaker glow worm kayaking",
+        "url": "https://www.bookme.co.nz/bookings/tauranga/activity/glow-worm-kayaking-experience-nz-kayaker/4058"
+      },
+      {
+        "label": "Waimarino glow worm kayaking",
+        "url": "https://glowwormkayaking.com/"
+      }
+    ],
+    "track": null
+  }
+]

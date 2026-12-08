@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "lake-tekapo-mt-john",
+    "name": "Lake Tekapo and Mt John",
+    "region": "Mackenzie",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Church of the Good Shepherd, Lake Tekapo",
+      "lat": -44.0033,
+      "lon": 170.4825
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Mt John: the direct track from beside Tekapo Springs is about 3 km return and 1.5 to 2 hours; the lakeshore loop is about 3 hours."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "The Mt John lakeshore loop makes a good short hill run from town."
+      },
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Hot pools at Tekapo Springs, stargazing tours on Mt John, the church at sunset."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 1,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Beautiful, so picturesque.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book for the walks. Stargazing tours on Mt John and Tekapo Springs sell out on clear summer nights, so book a day or two ahead if you want either."
+    },
+    "summary": "Milky blue lake with the Southern Alps behind and a small hill (Mt John) you can walk or run up from town. Good place to stop a night before riding the canals to Twizel.",
+    "highlights": [
+      "Church of the Good Shepherd on the lake edge",
+      "View from the top of Mt John across the whole basin",
+      "Night sky in the Aoraki Mackenzie Dark Sky Reserve",
+      "Lupins along the shore in early summer"
+    ],
+    "history": "Takapō was a seasonal stop for Ngāi Tahu travelling the inland routes and gathering food in the Mackenzie basin. The stone Church of the Good Shepherd was built in 1935 for the sheep station families. The University of Canterbury put its observatory on Mt John in the 1960s, and the area became part of an International Dark Sky Reserve in 2012.",
+    "logistics": "Sealed road all the way, on SH8. The Mt John track starts next to Tekapo Springs on Lakeside Drive. You can also drive up the observatory road and walk the short summit circuit (30 to 45 min) but the road has limited opening hours. Camping in town is at the holiday park; freedom camping rules are tight in the Mackenzie, so check the CamperMate app or council signs. Fuel and a small supermarket in the village.",
+    "hazards": "Strong nor'west winds and hot sun on the open hill. Very busy car parks at the church in the middle of the day.",
+    "season": "Peak season over Christmas and January, with coach tours at the church. Lupins flower in late November and December, so they may be over by late December. Fire bans are common in the Mackenzie in summer.",
+    "links": [
+      {
+        "label": "DOC: Tekapo Mt John Walkway",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-tekapo-area/things-to-do/tekapo-mt-john-walkway/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "a2o-tekapo-to-twizel",
+    "name": "Alps 2 Ocean: Tekapo to Twizel via the canals",
+    "region": "Mackenzie",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Lake Tekapo village",
+      "lat": -44.0048,
+      "lon": 170.4772
+    },
+    "end": {
+      "name": "Twizel",
+      "lat": -44.2575,
+      "lon": 170.0994
+    },
+    "distanceKm": 55,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Grade 2, 4 to 5 hours for most riders. Mostly flat gravel canal road and lakeside trail."
+      },
+      {
+        "mode": "bikepack",
+        "days": 2,
+        "note": "Do it as the first day of the full Alps 2 Ocean to Ōamaru, or ride out and back with a camp near Lake Pukaki."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Possible as a long flat run, but it's exposed and dull on foot. The bike is better."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 1,
+    "load": 2,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "The lakes from Tekapo to Twizel, beautiful and so picturesque.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. Shuttles back to Tekapo from Twizel can be booked with the local bike hire firms if you don't want to ride back."
+    },
+    "summary": "Easy day on the bike from Tekapo down the hydro canals to Lake Pukaki and on to Twizel, with Aoraki/Mt Cook straight ahead for half of it. Flat, fast gravel and a lot of sky.",
+    "highlights": [
+      "Turquoise canal water with Aoraki/Mt Cook at the end of it",
+      "Lake Pukaki shore and the view up the Tasman valley",
+      "Salmon farm on the canal (you can buy fresh fish)",
+      "Pukaki dam and the run into Twizel"
+    ],
+    "history": "The canals were dug in the 1970s for the Upper Waitaki hydro scheme, which moves water from Lake Tekapo to Lake Pukaki and on through power stations to the sea. Twizel was built in 1968 as the construction town for that scheme and was meant to be pulled down afterwards; the people who lived there refused. The Alps 2 Ocean trail opened as one of the first New Zealand Cycle Trail Great Rides.",
+    "logistics": "55 km on the official trail map (NZ Cycle Trail lists 54 km). From Tekapo the trail follows Tekapo Canal Road, a private road owned by Genesis Energy, to Hayman Road just south of Pukaki power station, then the trail weaves along the lake past the Pukaki visitor centre and over the dam to Twizel. Car shuttle: leave the 4x4 in Twizel, drive back, or ride back up SH8 (about the same distance, more traffic). Twizel has supermarket, fuel and bike shops. Water is scarce on the canal section, carry what you need. Climb and high point aren't published for this section; it loses height overall from Tekapo to Twizel.",
+    "hazards": "Genesis can close Tekapo Canal Road at any time, often at short notice in high wind. Nor'west wind can be brutal head-on along the canals. Vehicles share the canal road. No shade.",
+    "season": "Peak riding season. Hot, dry and windy, with afternoons usually windier than mornings, so start early. Check the Alps 2 Ocean trail alerts page for closures before you go.",
+    "links": [
+      {
+        "label": "Alps 2 Ocean: Lake Takapō to Twizel section",
+        "url": "https://www.timaru.govt.nz/alps2ocean/trail-map/alt-route-lake-tekapo-to-twizel"
+      },
+      {
+        "label": "Alps 2 Ocean trail alerts",
+        "url": "https://www.timaru.govt.nz/alps2ocean"
+      },
+      {
+        "label": "NZ Cycle Trail: Alps 2 Ocean",
+        "url": "https://www.nzcycletrail.com/trails/alps-2-ocean-trail/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        802512437,
+        1137144662,
+        802512438,
+        802512436,
+        1137142157,
+        802512439,
+        88254056,
+        814838261,
+        95733754,
+        1018418463,
+        833856609,
+        95733746,
+        1018418464,
+        95733766,
+        317186525,
+        23157653,
+        833856608,
+        833856605,
+        317186526,
+        1468596397,
+        147656683,
+        1136956741,
+        1136956742,
+        1136956743,
+        215291258,
+        1468596395,
+        1136956749,
+        215291326,
+        215291323,
+        531230692,
+        531230693,
+        531230695,
+        88259128,
+        215291322,
+        804196912,
+        196554947,
+        215291296,
+        215291319,
+        196588783,
+        215291318,
+        215291320,
+        217288693,
+        215291321,
+        805974676,
+        1180369339,
+        44033265,
+        697720957
+      ]
+    }
+  },
+  {
+    "id": "two-thumb-track",
+    "name": "Two Thumb Track (Te Araroa), Rangitata to Tekapo",
+    "region": "Mackenzie",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Bush Stream car park, Rangitata Gorge Road",
+      "lat": -43.623,
+      "lon": 170.8947
+    },
+    "end": {
+      "name": "Lake Tekapo village (Pioneer Drive and SH8)",
+      "lat": -44.0048,
+      "lon": 170.4772
+    },
+    "distanceKm": 74.2,
+    "climbM": null,
+    "highPointM": 1925,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 4,
+        "note": "3 to 5 days in the Te Araroa notes. Huts at Crooked Spur, Stone, Royal and Camp Stream."
+      },
+      {
+        "mode": "run",
+        "days": 2,
+        "note": "Fast and light with one hut night is doable for a fit runner, but the Bush Stream crossings and Stag Saddle slow you down."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Southern half only: out and back from the Lilybank Road end to Camp Stream Hut and Stag Saddle. Gets you the ridge views without the car shuttle."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 4,
+    "load": 5,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Unreal, walking north to south down the ridges alongside Mt Cook towards Lake Tekapo.",
+    "booking": {
+      "required": false,
+      "note": "No bookings. Crooked Spur, Stone and Royal huts are DOC backcountry huts (8 bunks or fewer), first come first served. Camp Stream Hut is private (Mackenzie Alpine Trust), 6 bunks, $10 donation in the tin. Carry the tent; in Te Araroa season (Dec to Feb) the huts fill with southbound walkers. Te Araroa asks everyone to register before starting."
+    },
+    "summary": "Three to five days of high country walking from the Rangitata over Stag Saddle, the highest point on Te Araroa, then down the ridge towards Lake Tekapo with Aoraki/Mt Cook across the basin. Proper remote stuff, with lots of river crossings on day one.",
+    "highlights": [
+      "Stag Saddle at 1925 m, highest point on Te Araroa",
+      "Ridge walk down from Stag Saddle with Lake Tekapo and the Southern Alps in front of you",
+      "Bush Stream gorge and the old musterers' huts",
+      "Camp Stream Hut, a tiny restored hut on the tops"
+    ],
+    "history": "This is Mesopotamia and Mackenzie sheep country, taken up as runs in the 1850s and 60s; Samuel Butler farmed Mesopotamia in the 1860s and used it in his novel Erewhon. Several of the huts were built by musterers. The route became part of Te Araroa, which opened as a full trail in 2011, and it's the section that takes walkers from the Rangitata into the Mackenzie.",
+    "logistics": "Bush Stream car park is at the end of Rangitata Gorge Road past Mesopotamia Station, a long gravel road with very little traffic. The end is in Tekapo village. Section times from Te Araroa: Bush Stream car park to Crooked Spur Hut 10 km/4 h, to Stone Hut 9.5 km/5 h, to Royal Hut 6.5 km/2 h, over Stag Saddle to Camp Stream Hut 14 km/6 h, down to the Boundary Stream car park on Lilybank Road 18 km/5 h, then 15 km/4 h of road into Tekapo. The car shuttle is the problem: the two ends are a long way apart by road (via Fairlie and Geraldine), with no scheduled bus to Bush Stream. Options: (1) do only the southern half from Lilybank Road as an out and back; (2) leave the 4x4 at Bush Stream and the bike in Tekapo, then ride back round by road (a long day or two, partly gravel); (3) ask the Rangitata bypass shuttle from Geraldine, which serves Mesopotamia, about a drop-off. Camp Stream Hut has no water supply, fill up at the stream. No camping past Boundary Stream (private land). Not a bike route; the track uses 4WD farm tracks in places but crosses private land and an alpine pass. No dogs. Total climb isn't published.",
+    "hazards": "Many crossings of Bush Stream, straightforward in normal flow but dangerous after rain or in snowmelt; cross early in the morning in spring. Sawtooth Bluff in the gorge is the tricky spot, cross to the true right before it. The Bush Stream bridge shown on old maps has been removed. Stag Saddle is a remote alpine pass, poorly marked in places; don't go over in bad weather and only take the ridge route down in good conditions, otherwise use the Camp Stream valley route. Stone Hut is in avalanche terrain. Lilybank Road is narrow and dusty with fast vehicles.",
+    "season": "Dec to Feb is the best window, but it's also peak Te Araroa southbound season, so expect walkers at every hut. Snow can linger on Stag Saddle into early summer and summer storms bring snow down to the tops. Nor'west rain on the Main Divide raises Bush Stream quickly. The Geraldine community bus doesn't run 20 Dec to 5 Jan.",
+    "links": [
+      {
+        "label": "Te Araroa / Herenga ā Nuku: Two Thumb Track",
+        "url": "https://www.herengaanuku.govt.nz/track/two-thumb-track/pdfPreview"
+      },
+      {
+        "label": "DOC: Bush Stream and Camp Stream tracks",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/te-kahui-kaupeka-conservation-park/things-to-do/tracks/bush-stream-and-camp-stream-tracks/"
+      },
+      {
+        "label": "Te Araroa trail",
+        "url": "https://www.teararoa.org.nz/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        1136476235,
+        1136476236,
+        217288704,
+        217288687,
+        217288597,
+        217288690,
+        217288718,
+        217288689,
+        217288686,
+        217288691,
+        217288698,
+        217288682,
+        217288688,
+        217213167,
+        1136779031,
+        317764644,
+        1379639511,
+        1136789317,
+        930863420,
+        930863431,
+        930863430,
+        1136795786,
+        930863425,
+        930863426,
+        217288685,
+        217288583,
+        464694585,
+        1356044367,
+        217288584,
+        1356044368,
+        833781716,
+        217288587,
+        1136844134,
+        1136844135,
+        217288695,
+        404419348,
+        404419353,
+        404419350,
+        404419341,
+        1018418487,
+        316318045,
+        1137146351,
+        1137146350,
+        1137146349,
+        1137146348,
+        1018418488,
+        1123179943,
+        1137146347,
+        1379639311,
+        1137146364,
+        217288702,
+        31302522,
+        31302521,
+        1137142146,
+        1137142147,
+        372012081,
+        1137142150,
+        1137142148,
+        1137142149
+      ]
+    }
+  },
+  {
+    "id": "hooker-valley-track",
+    "name": "Hooker Valley Track",
+    "region": "Aoraki/Mt Cook",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "White Horse Hill car park",
+      "lat": -43.7182,
+      "lon": 170.0929
+    },
+    "distanceKm": 10,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "About 3 hours return on gravel and boardwalk, three swing bridges."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Easy flat run if you go early before the crowds."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 1,
+    "bucket": 4,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "No booking. DOC charges for parking at White Horse Hill: $2.50 per half hour or $25 a day, card only."
+    },
+    "summary": "Flat walk up the valley under Aoraki/Mt Cook to Hooker Lake, where there are often icebergs. The easiest big-mountain view in the country, so go at dawn.",
+    "highlights": [
+      "Hooker Lake with icebergs and Aoraki at the head of the valley",
+      "Three swing bridges, including a new 189 m one opened in July 2026",
+      "Mueller Lake lookout",
+      "Mt Sefton's ice cliffs from the Kakīroa lookout"
+    ],
+    "history": "Aoraki is the most sacred ancestor of Ngāi Tahu, and the national park area has Tōpuni status. The name was returned to the mountain under the Ngāi Tahu settlement in 1998. Julius von Haast named the Hooker after the botanist Joseph Hooker in the 1860s.",
+    "logistics": "SH80 to Aoraki/Mt Cook village, then Hooker Valley Road to the White Horse Hill car park and DOC campground. Toilets at the start and about 15 min past the second bridge, treated water at the campground shelter. White Horse Hill Campground (DOC) is the place to stay; it doesn't take bookings in all seasons so arrive early. No bikes on the track. No dogs in the national park.",
+    "hazards": "Lake water is about 3°C, don't swim. Icebergs can roll. Weather changes fast with strong wind and rain. Stay on the marked track, which avoids avalanche paths. Snow can close SH80.",
+    "season": "Packed with day trippers from mid-morning in summer. Dawn or evening is far quieter and the light is better. Long daylight helps.",
+    "links": [
+      {
+        "label": "DOC: Hooker Valley Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/hooker-valley-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 6204716
+    }
+  },
+  {
+    "id": "mueller-hut",
+    "name": "Mueller Hut via Sealy Tarns",
+    "region": "Aoraki/Mt Cook",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "White Horse Hill car park",
+      "lat": -43.7182,
+      "lon": 170.0929
+    },
+    "distanceKm": 10.4,
+    "climbM": 1000,
+    "highPointM": 1800,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "Up in about 4 hours, a night in the hut, down in about 3."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Day trip to the hut and back if the hut is full; still a big climb on steps then scree."
+      },
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Sealy Tarns only: about 2 hours up and 600 m of steps, the lower half of the route."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 2,
+    "load": 4,
+    "bucket": 5,
+    "source": "suggested",
+    "booking": {
+      "required": true,
+      "note": "From 2 Nov 2026 to 2 May 2027 the hut must be booked online through DOC, no spaces held for walk-ins. 28 bunks. $60 a night weekdays, $62 weekends between 1 Dec and 29 Feb. If the online system shows nothing, it's full. Book as soon as you know your dates; summer weekends go weeks ahead."
+    },
+    "summary": "Steep climb from the valley floor up about 2,200 steps to Sealy Tarns, then scree and a ridge to a red hut at about 1800 m looking straight across at Aoraki and the Mueller Glacier. Stay the night for the sunset and the avalanches off Mt Sefton.",
+    "highlights": [
+      "Aoraki/Mt Cook and the Hooker valley from the Sealy Range",
+      "Avalanches and icefall off Mt Sefton across the valley",
+      "Sealy Tarns halfway up",
+      "Scramble up Mt Ollivier, 30 min from the hut"
+    ],
+    "history": "Mt Ollivier was Edmund Hillary's first real mountain climb, in 1939. The Mueller Glacier was named for the botanist Ferdinand von Mueller. The current hut replaced older huts on the range and is run by DOC with a seasonal warden.",
+    "logistics": "Start from White Horse Hill (DOC car park, $25 a day, $50 for an overnight) or walk from the village. DOC lists 5.2 km one way and 1000 m of height gain. Gas cookers and solar lights in the hut; bring a stove anyway as backup, all your food and a sleeping bag. Whether you can camp near the hut isn't stated by DOC, so ask at the Aoraki/Mt Cook visitor centre before relying on the tent. Daily radio check-in from the hut at 6:45 pm. No bikes, no dogs.",
+    "hazards": "Alpine route, unmaintained above Sealy Tarns. The scree can turn into a steep snow slope and DOC says to continue only with avalanche knowledge and gear if there's snow. Ice on the lower ridge in the morning. Route-finding is hard in cloud, follow the orange markers. Strong wind on the ridge. Snow can fall any month.",
+    "season": "Summer (Dec to Feb) is the only time it's a moderate tramp rather than a mountaineering trip, but check the NZ Avalanche Advisory if there's been fresh snow.",
+    "links": [
+      {
+        "label": "DOC: Mueller Hut Route",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/mueller-hut-route/"
+      },
+      {
+        "label": "DOC: Mueller Hut bookings",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/huts/mueller-hut/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 6062291
+    }
+  },
+  {
+    "id": "roys-peak",
+    "name": "Roys Peak",
+    "region": "Wānaka",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Roys Peak car park, Wānaka-Mount Aspiring Road",
+      "lat": -44.6734,
+      "lon": 169.0717
+    },
+    "distanceKm": 16,
+    "climbM": 1200,
+    "highPointM": 1578,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "A full day for most walkers, steep farm zigzags all the way."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Good uphill run on a wide, even track. Over 1,200 m in 8 km."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 3,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Wānaka is beautiful, with loads of good hiking.",
+    "booking": {
+      "required": false,
+      "note": "No booking and the car park is free, but it fills up."
+    },
+    "summary": "Relentless zigzag climb from the lake to a summit above Lake Wānaka, with the famous photo spot on the ridge just below. Very busy; go before dawn or later in the evening.",
+    "highlights": [
+      "The ridge viewpoint over Lake Wānaka's arms and islands",
+      "Mt Aspiring/Tititea from the summit",
+      "Sunrise from the top",
+      "Fast descent back to the lake for a swim"
+    ],
+    "history": "The track crosses Mount Roy Station, a working sheep farm, and the upper slopes are in the Roys Peak Conservation Area. The land around Lake Wānaka was a Ngāi Tahu seasonal food gathering area before the runs were taken up in the 1850s and 60s.",
+    "logistics": "Car park about 6 km west of Wānaka on Wānaka-Mount Aspiring Road. Toilets at the car park and near the photo viewpoint, 30 min below the summit. No water on the track, carry plenty. Mountain bikes are banned. DOC gives 16 km return and over 1,200 m of climb; 1,200 is used here as the lower bound. You can carry on along the ridge to Mt Alpha but it's a longer, rougher route.",
+    "hazards": "No shade and no water, so heat is the real risk on a summer afternoon. Weather changes fast up top. Don't rely on a phone torch if you start in the dark.",
+    "season": "Open (the lambing closure is 1 Oct to 10 Nov). Hot and crowded over Christmas and January; the queue at the photo spot is real by mid-morning. Isthmus Peak is the quieter alternative.",
+    "links": [
+      {
+        "label": "DOC: Roys Peak Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        403925102,
+        403925096,
+        491847198,
+        1334653890,
+        403925104
+      ]
+    }
+  },
+  {
+    "id": "isthmus-peak",
+    "name": "Isthmus Peak",
+    "region": "Wānaka",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Isthmus Peak car park, SH6 north of Lake Hāwea",
+      "lat": -44.4664,
+      "lon": 169.2477
+    },
+    "distanceKm": 16,
+    "climbM": 1000,
+    "highPointM": 1385,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "16 km return on a farm track, a half to full day."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Steady, runnable gradient on the way down."
+      },
+      {
+        "mode": "mtb",
+        "days": 1,
+        "note": "Bikes are allowed, but DOC says you'll push on many sections. Not worth it."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 3,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Wānaka is beautiful, with loads of good hiking.",
+    "booking": {
+      "required": false,
+      "note": "No booking. Small car park right beside the highway."
+    },
+    "summary": "Same sort of climb as Roys Peak but with views over both Lake Wānaka and Lake Hāwea at once, and far fewer people.",
+    "highlights": [
+      "Lake Wānaka and Lake Hāwea on either side of the Neck",
+      "Southern Alps and Mt Aspiring to the west",
+      "Quieter than Roys Peak",
+      "Can link along to Glen Dene ridge"
+    ],
+    "history": "The peak sits above The Neck, the narrow isthmus between the two lakes that gives it its name, and was part of the old Ngāi Tahu route through to the West Coast via Haast Pass. The track crosses Glen Dene station into the Matatiaho Conservation Area.",
+    "logistics": "About 30 min drive north of Wānaka on SH6 past Lake Hāwea township. DOC gives 8 km each way and about 1,000 m of climb. No water on the track. Private land: stay on the track, leave gates as you find them. No firearms.",
+    "hazards": "Steep, rocky upper section and false summits. Quick weather changes and whiteout in cloud. Busy highway car park. Hot and exposed in summer.",
+    "season": "The ridge closes for deer fawning from 20 Nov to 20 Dec, so it reopens just before Jack arrives; check the DOC page in case dates move. Safari hunting on the station in the March to May roar.",
+    "links": [
+      {
+        "label": "DOC: Isthmus Peak Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/matatiaho-conservation-area/things-to-do/isthmus-peak-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        1449648937,
+        154906166,
+        332240756
+      ]
+    }
+  },
+  {
+    "id": "rob-roy-glacier",
+    "name": "Rob Roy Glacier Track",
+    "region": "Wānaka",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Raspberry Creek car park, West Matukituki",
+      "lat": -44.5102,
+      "lon": 168.7436
+    },
+    "distanceKm": 10,
+    "climbM": 400,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "3 to 4 hours return to the upper lookout."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Short, steep, rooty run up a gorge; quick on the way down."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 2,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "Wānaka is beautiful, with loads of good hiking.",
+    "booking": {
+      "required": false,
+      "note": "No booking."
+    },
+    "summary": "Short climb out of the Matukituki valley through beech forest to a lookout right under a hanging glacier. Half a day of walking for one of the best glaciers you can reach without a pass.",
+    "highlights": [
+      "Rob Roy Glacier and its icefall from the upper lookout",
+      "Swing bridge over the West Matukituki",
+      "Beech forest gorge",
+      "Kea around the lookout"
+    ],
+    "history": "The Matukituki valley is the main way into Mt Aspiring/Tititea National Park, created in 1964. Climbers have used the valley to reach Mt Aspiring since the early 1900s.",
+    "logistics": "54 km from Wānaka on Wānaka-Mount Aspiring Road, about 1 h 20 min. The last 30 km are gravel and the final 10 km has several fords; after a day with little rain 2WD can usually get through, after heavy rain even 4WD may not. Check the fords on foot if unsure and don't block farm gates. About 15 min from the car park to the swing bridge, which has a limit on numbers. DOC gives 10 km return; climb is roughly 400 m by most accounts but DOC doesn't publish it. Combine with an overnight up the West Matukituki to Aspiring Hut if you want more.",
+    "hazards": "Avalanche paths between the lower and upper lookouts (mainly May to November). Steep drop-offs at crossings. Kea will wreck unattended gear. Road washouts after heavy rain.",
+    "season": "Summer is the safe time to go to the upper lookout. Busy car park in January; arrive early. Sandflies at Raspberry Creek.",
+    "links": [
+      {
+        "label": "DOC: Rob Roy Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/rob-roy-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 17651428
+    }
+  },
+  {
+    "id": "skydive-wanaka",
+    "name": "Skydive Wānaka",
+    "region": "Wānaka",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Wānaka Airport, 14 Mustang Lane",
+      "lat": -44.7225,
+      "lon": 169.2455
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Tandem jump from 9,000, 12,000 or 15,000 ft. Half a day with waiting and weather."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 1,
+    "bucket": 4,
+    "source": "friend",
+    "recommendedBy": "The skydive there was a highlight.",
+    "booking": {
+      "required": true,
+      "note": "Book online. Prices: 9,000 ft $379, 12,000 ft $469, 15,000 ft $575 (NZD, before photos and video). 1.2% card surcharge at the drop zone. Weather cancellations are common, so book early in your Wānaka stay to leave room to reschedule."
+    },
+    "summary": "Tandem skydive over Lake Wānaka and the Southern Alps, up to 60 seconds of freefall from 15,000 ft.",
+    "highlights": [
+      "Lake Wānaka and Lake Hāwea from above",
+      "Mt Aspiring and the Main Divide",
+      "Up to 60 seconds of freefall from 15,000 ft"
+    ],
+    "history": "No real history here; it's a commercial drop zone at Wānaka's small airport, which also hosts the Warbirds Over Wanaka airshow.",
+    "logistics": "Wānaka Airport is about 10 km from town on SH6. Drive yourself. There's a return transfer from Queenstown on some days (Mon, Wed, Fri, Sun) for $20 more, but with the 4x4 you don't need it. Minimum weight 30 kg; if you're 95 kg or over check their FAQ.",
+    "hazards": "Wind and cloud cancel jumps; that's the main risk to your plans.",
+    "season": "Summer is the busiest time, with long days and more jump slots. Book a few days ahead over Christmas and New Year.",
+    "links": [
+      {
+        "label": "Skydive Wānaka prices",
+        "url": "https://www.skydivewanaka.com/prices-and-packages/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "kepler-track",
+    "name": "Kepler Track",
+    "region": "Fiordland",
+    "island": "south",
+    "shape": "loop",
+    "start": {
+      "name": "Kepler Track car park (Control Gates), Te Anau",
+      "lat": -45.4427,
+      "lon": 167.6901
+    },
+    "distanceKm": 60,
+    "climbM": null,
+    "highPointM": 1472,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 4,
+        "note": "The standard Great Walk: 3 nights in Luxmore, Iris Burn and Moturau huts."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "With the tent: one night at Iris Burn campsite. Day 1 car park to Iris Burn over the tops (about 28 km), day 2 out via Moturau to Rainbow Reach (22 km) or the car park (32 km)."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "The Kepler Challenge race runs the full 60 km loop in December; a fit runner can do it in a day with no booking. Very long day."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 2,
+    "load": 4,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "Great, but you'll likely need to book unless you have a tent.",
+    "booking": {
+      "required": true,
+      "note": "Great Walk season runs 27 Oct 2026 to 30 Apr 2027, and every hut and campsite night must be booked through DOC, tents included. Huts $132 a night, campsites (Brod Bay and Iris Burn only) $42 a night for international adults. Bookings opened 19 May 2026 and the huts sell out fast for summer; campsites have more slack. No booking is needed to run or day-walk it."
+    },
+    "summary": "Big loop from Te Anau up through beech forest to Luxmore Hut, along an exposed ridge with views of Lake Te Anau and the Murchison Mountains, then down to the Iris Burn and out along the Waiau River.",
+    "highlights": [
+      "The ridge between Luxmore Hut and the Iris Burn, a whole morning above the bushline",
+      "Luxmore summit side trip at 1472 m",
+      "Luxmore Caves near the hut",
+      "Iris Burn waterfall"
+    ],
+    "history": "DOC opened the Kepler in 1988, built specifically as a Great Walk to take pressure off the Milford and Routeburn. The Kepler Challenge mountain run has used the track since 1988.",
+    "logistics": "Start from the Kepler Track car park at the Control Gates, 5 km from Te Anau, or the DOC visitor centre (50 min walk to the track). Rainbow Reach car park (12 km from Te Anau) is the other exit, so the 4x4 can be left at either. Shuttles run daily to both ends in season, and a water taxi goes to Brod Bay. Hut stages: car park to Brod Bay 5.6 km, to Luxmore Hut 8.2 km, to Iris Burn Hut 14.6 km, to Moturau Hut 16.2 km, to Rainbow Reach 6 km, to the car park 9.5 km. No bikes, no dogs (national park). Total climb isn't published by DOC.",
+    "hazards": "Avalanche risk on the tops can run into December; DOC may close the alpine section between Luxmore and Iris Burn. Fiordland weather turns fast and the ridge is fully exposed to wind. Kea will go for your gear. Didymo: clean your gear between rivers.",
+    "season": "Inside the Great Walk season, with wardens in huts. The Kepler Challenge is on the first Saturday in December, before Jack arrives. Sandflies at Iris Burn and Moturau.",
+    "links": [
+      {
+        "label": "DOC: Kepler Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/kepler-track/"
+      },
+      {
+        "label": "DOC Great Walks bookings",
+        "url": "https://www.doc.govt.nz/great-walks"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 1385141
+    }
+  },
+  {
+    "id": "te-anau-glowworm-caves",
+    "name": "Te Anau Glowworm Caves",
+    "region": "Fiordland",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau",
+      "lat": -45.4174,
+      "lon": 167.7119
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "2.5 hours: boat across Lake Te Anau, then a guided walk and small boat ride through the glowworm grotto."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Mentioned glow worm kayaking around Te Anau.",
+    "booking": {
+      "required": true,
+      "note": "Book with RealNZ, from $154. Free cancellation up to 24 hours before if booked direct. Evening trips fill in summer."
+    },
+    "summary": "Boat across Lake Te Anau to a young limestone cave with a river running through it, then a small boat into a dark grotto lit by glowworms. There's no kayak tour here; this is the Te Anau glowworm trip.",
+    "highlights": [
+      "Glowworm grotto by boat in total silence",
+      "Underground waterfalls in the cave",
+      "Crossing Lake Te Anau into the Murchison Mountains side"
+    ],
+    "history": "The cave is thought to be the Te Ana-au, 'cave of swirling water', from Ngāi Tahu tradition, which gave the lake its name. It was rediscovered by Lawson Burrows in 1948 after years of searching.",
+    "logistics": "Leaves from the RealNZ centre on the Te Anau lakefront; check in 30 min before. No road access to the caves. Bring a warm layer, the cave is 8 to 12°C. No photos inside. Glowworm kayak tours (which your friend may be thinking of) are in the North Island, at McLaren Falls near Tauranga and on Lake Karapiro; nothing like that turned up for Te Anau.",
+    "hazards": "Slippery steps and low ceilings in the cave.",
+    "season": "Runs all year. Good wet-weather plan when the Kepler or Milford Road is off.",
+    "links": [
+      {
+        "label": "RealNZ: Te Anau Glowworm Caves",
+        "url": "https://www.realnz.com/en/experiences/glowworm-caves/te-anau-glowworm-caves/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "milford-track",
+    "name": "Milford Track",
+    "region": "Fiordland",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Te Anau Downs (boat to Glade Wharf)",
+      "lat": -45.1928,
+      "lon": 167.829
+    },
+    "end": {
+      "name": "Sandfly Point (boat to Milford Sound)",
+      "lat": -44.6836,
+      "lon": 167.9025
+    },
+    "distanceKm": 53.5,
+    "climbM": null,
+    "highPointM": 1154,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 4,
+        "note": "Fixed itinerary in season: 3 nights in Clinton, Mintaro and Dumpling huts, one direction only, no camping."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 4,
+    "load": 3,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "Milford Sound is incredible, recommend the hike and the cruise.",
+    "booking": {
+      "required": true,
+      "note": "Huts must be booked for every night in the Great Walk season (1 Nov 2026 to 30 Apr 2027): $152 a night for international adults, so $456 for the three huts, plus boats at both ends. 2026/27 bookings opened on 13 May 2026 and the Milford usually sells out within minutes to an hour for peak summer. By December the season is likely full; check the DOC booking system for cancellations, which do come up, and be flexible on dates. Guided walks (Ultimate Hikes) are the expensive alternative."
+    },
+    "summary": "Four days up the Clinton valley, over Mackinnon Pass and down the Arthur valley to Milford Sound, with the side trip to Sutherland Falls. The classic, but tightly controlled: booked huts, one direction, no tents.",
+    "highlights": [
+      "Mackinnon Pass and its memorial at 1154 m",
+      "Sutherland Falls, 580 m",
+      "Clinton valley rainforest and waterfalls everywhere after rain",
+      "Finishing by boat into Milford Sound"
+    ],
+    "history": "Quintin McKinnon and Ernest Mitchell found the route over the pass in 1888, and tourists were walking it within a year or two. A 1908 article in a London magazine called it the finest walk in the world, and the name stuck. The track follows Māori routes used to reach pounamu at Piopiotahi.",
+    "logistics": "Leave the 4x4 at Te Anau Downs (about 30 min from Te Anau), boat to Glade Wharf (1 h 15 min). At the end, boat from Sandfly Point to Milford Sound (20 min) then a bus back to Te Anau Downs or Te Anau. All transport has to be booked in advance, there's no road at either end. Day stages: 5 km, 17.5 km, 13 km, 18 km. No bikes, no running through, no camping. You can do a short day walk in from Glade Wharf with a boat booking.",
+    "hazards": "Not an all-weather track: the Clinton and Arthur valleys flood and DOC sometimes helicopters walkers past flooded sections. Avalanche risk into December. No phone signal, carry a PLB. Sandflies at Sandfly Point (it earns the name).",
+    "season": "Fiordland gets rain on more days than not in summer, which makes the waterfalls. Fully booked through the summer. Outside the season (May to late Oct) it's unmanaged and needs avalanche skills.",
+    "links": [
+      {
+        "label": "DOC: Milford Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/"
+      },
+      {
+        "label": "DOC Great Walks bookings",
+        "url": "https://www.doc.govt.nz/great-walks"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 1385121
+    }
+  },
+  {
+    "id": "milford-sound-cruise-kayak",
+    "name": "Milford Sound cruise or kayak",
+    "region": "Fiordland",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Milford Sound Visitor Terminal",
+      "lat": -44.6682,
+      "lon": 167.927
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "kayak",
+        "days": 1,
+        "note": "Guided sea kayak trips: Rosco's Milford Cruiser (2 h paddling, about 5 km) from $189, or a day trip from Te Anau from $259. Southern Discoveries does a cruise plus up to 90 min kayak for $295."
+      },
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Cruise to the Tasman Sea and back, about 2 hours. RealNZ lists $139 to $145 for an adult."
+      },
+      {
+        "mode": "drive",
+        "days": 1,
+        "note": "The Milford Road itself, Te Anau to Milford, with stops at Mirror Lakes, The Divide (Key Summit) and the Homer Tunnel (Gertrude Saddle)."
+      }
+    ],
+    "recommendedMode": "kayak",
+    "days": 2,
+    "load": 2,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "Incredible, recommend the hike and the cruise.",
+    "booking": {
+      "required": true,
+      "note": "Book cruises and kayaks a few days ahead in summer, more over Christmas. Kayak trips are weather dependent and get cancelled in strong wind. Prices above are from booking listings in late 2026, check the operators."
+    },
+    "summary": "Fiord with sheer walls, Mitre Peak and waterfalls coming straight off the rock, best seen from water level. Pair it with Key Summit or Gertrude Saddle on the drive in and camp in the Eglinton valley.",
+    "highlights": [
+      "Mitre Peak/Rahotu from the water",
+      "Stirling and Bowen falls, huge after rain",
+      "Fur seals and sometimes dolphins",
+      "The Milford Road through the Homer Tunnel"
+    ],
+    "history": "Piopiotahi to Ngāi Tahu, named for the piopio, a bird now extinct. A Welsh sealer named it after Milford Haven in the early 1800s. The Homer Tunnel was started in the 1930s and opened to traffic in 1953, which is what made day trips possible.",
+    "logistics": "120 km from Te Anau on SH94, about 2 hours without stops. Fill up with fuel in Te Anau. Parking at Milford is limited and paid; arrive early or late to dodge the coach rush in the middle of the day. Camping: DOC campsites along the Milford Road in the Eglinton valley (Cascade Creek, Knobs Flat and others), first come first served. No freedom camping along the road. Chains may be needed in winter, not summer.",
+    "hazards": "The road closes for slips, rockfall and avalanche risk; check NZTA road status for SH94. Sandflies at the wharf are ferocious. Cold water if you capsize, kayak guides brief you.",
+    "season": "Rain is likely most days and makes the waterfalls; clear days are the exception. Busiest late December to February.",
+    "links": [
+      {
+        "label": "Rosco's Milford Kayaks",
+        "url": "https://www.newzealand.com/uk/plan/business/roscos-milford-kayaks/"
+      },
+      {
+        "label": "RealNZ Milford Sound cruise",
+        "url": "https://www.realnz.com/"
+      },
+      {
+        "label": "Southern Discoveries cruise and kayak",
+        "url": "https://www.newzealand.com/de/plan/business/cruise-and-kayak-milford-sound-southern-discoveries/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "key-summit",
+    "name": "Key Summit",
+    "region": "Fiordland",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "The Divide car park, Milford Road",
+      "lat": -44.8248,
+      "lon": 168.1177
+    },
+    "distanceKm": 6.8,
+    "climbM": 387,
+    "highPointM": 919,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "About 3 hours return, first hour on the Routeburn Track then a 20 min climb to the top."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Short and runnable; an hour and a bit."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 1,
+    "bucket": 3,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "No booking for a day walk."
+    },
+    "summary": "Short climb from the Milford Road up the start of the Routeburn to an alpine knob with tarns and views down three valleys and over the Darran Mountains. The best short stop on the drive to Milford.",
+    "highlights": [
+      "Darran Mountains and the Hollyford valley",
+      "Alpine tarns and bog plants on the top nature walk",
+      "Lake Marian and the Ailsa Mountains in clear weather"
+    ],
+    "history": "Key Summit sits where three river systems split, to the Hollyford, the Eglinton and the Greenstone. It's inside Te Wāhipounamu, the South West New Zealand World Heritage Area, listed in 1990.",
+    "logistics": "The Divide is 85 km from Te Anau on SH94, the lowest east-west pass in the Southern Alps, with a shelter and toilets. Climb worked out from DOC's heights (The Divide 532 m, Key Summit 919 m). Same car park as the Routeburn's western end, so it fills up. No bikes, no dogs.",
+    "hazards": "Exposed on top in wind and rain. Boardwalk on the summit loop is slippery when wet.",
+    "season": "Clouded in on many summer days; check the forecast and go if you get a clear morning.",
+    "links": [
+      {
+        "label": "DOC: Key Summit Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track-key-summit-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 6207460
+    }
+  },
+  {
+    "id": "gertrude-saddle",
+    "name": "Gertrude Saddle",
+    "region": "Fiordland",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Gertrude Saddle car park, Milford Road",
+      "lat": -44.7685,
+      "lon": 168.0029
+    },
+    "distanceKm": 7,
+    "climbM": 646,
+    "highPointM": 1410,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "4 to 6 hours return. Valley walk, then steep slabs with fixed cables past Black Lake to the saddle."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Runnable in the valley only; the slabs are hands-on."
+      }
+    ],
+    "recommendedMode": "hike",
+    "days": 1,
+    "load": 3,
+    "bucket": 5,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "No booking."
+    },
+    "summary": "Short, steep unmarked route from near the Homer Tunnel up granite slabs and past Black Lake to a saddle that looks straight down Milford Sound. Fine for a good scrambler in dry weather, nasty in the wet.",
+    "highlights": [
+      "View down to Milford Sound from the saddle",
+      "Black Lake under the headwall",
+      "Gertrude valley cirque and its waterfalls",
+      "Darran Mountains peaks all around"
+    ],
+    "history": "The Gertrude valley has been a training ground for New Zealand climbers since the 1930s; the NZ Alpine Club's Homer Hut is at the bottom of the route.",
+    "logistics": "Car park just off SH94 on the Te Anau side of the Homer Tunnel, about 98 km from Te Anau, beside Homer Hut. About 3.5 km each way. Distance and time are from third-party guides (DOC doesn't publish them); ascent from DOC's safety handout. No markers above the bushline, so carry a map or GPX. Carry a PLB. No bikes.",
+    "hazards": "DOC rates it expert. Wet rock slabs are very slippery and people have died here after falls; if there's rain or snow, don't go. Stream crossings that flood quickly. Avalanche danger usually May to November but any time old snow remains. Steep drop-offs at the saddle.",
+    "season": "Summer is the only sensible time, and only on a dry day after a dry night. Snow can sit in the upper gully into early summer.",
+    "links": [
+      {
+        "label": "DOC: Gertrude Saddle Route",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/gertrude-saddle-route/"
+      },
+      {
+        "label": "DOC: Gertrude Saddle safety handout (PDF)",
+        "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/fiordland/gertrude-saddle-safety-handout.pdf"
+      }
+    ],
+    "track": {
+      "type": "osm-ways",
+      "ids": [
+        568837725,
+        568837724,
+        23433126
+      ]
+    }
+  },
+  {
+    "id": "routeburn-track",
+    "name": "Routeburn Track",
+    "region": "Fiordland / Mt Aspiring",
+    "island": "south",
+    "shape": "oneway",
+    "start": {
+      "name": "Routeburn Shelter, near Glenorchy",
+      "lat": -44.7188,
+      "lon": 168.2787
+    },
+    "end": {
+      "name": "The Divide, Milford Road",
+      "lat": -44.8248,
+      "lon": 168.1177
+    },
+    "distanceKm": 33,
+    "climbM": null,
+    "highPointM": 1255,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 3,
+        "note": "Standard Great Walk, 2 nights in huts or campsites. Needs bookings and a car relocation."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Out and back from Routeburn Shelter to Harris Saddle (and Conical Hill) in a day: no booking, no shuttle."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Full traverse in a day (33 km) if you can sort transport between the ends."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 3,
+    "bucket": 5,
+    "source": "friend",
+    "recommendedBy": "Amazing.",
+    "booking": {
+      "required": true,
+      "note": "Overnight only: huts ($132) and campsites ($42) for international adults must be booked for 1 Nov to 30 Apr. Bookings opened 15 May 2026 and huts sell out quickly for summer. Day walks and runs need no booking."
+    },
+    "summary": "Alpine crossing between Mt Aspiring and Fiordland national parks, up the Route Burn to Harris Saddle, then along the Hollyford Face to Lake Mackenzie and down to The Divide. As a day run out and back from the Glenorchy end you get the best of it without the shuttle.",
+    "highlights": [
+      "Routeburn Falls and the flats below",
+      "Harris Saddle at 1255 m and Conical Hill side trip",
+      "Hollyford Face traverse with the Darran Mountains opposite",
+      "Lake Mackenzie and Earland Falls"
+    ],
+    "history": "Māori used the route to reach pounamu in the Dart and on the West Coast. Pākehā explorers crossed it in the 1860s. Lake Howden Hut, at the old junction with the Greenstone, was lost in a 2020 storm.",
+    "logistics": "Routeburn Shelter is 25 km from Glenorchy (partly gravel), The Divide 85 km from Te Anau; by road the two ends are 325 km apart. For a traverse use a car relocation service or the track shuttles, booked in advance. Sections: Shelter to Routeburn Flats 7.5 km, to Routeburn Falls 2.3 km, to Lake Mackenzie 11.3 km, to The Divide 12 km. Lake Howden Hut was destroyed in a 2020 storm. No bikes, no dogs. Total climb isn't published by DOC.",
+    "hazards": "Avalanche paths can be active into December. Flooding after heavy rain. Steep drop-offs on the Hollyford Face. Up to 9,000 mm of rain a year. Sandflies and wasps.",
+    "season": "Great Walk season with wardens. Snow can linger near Harris Saddle in early summer. Busy, especially the Routeburn Falls section.",
+    "links": [
+      {
+        "label": "DOC: Routeburn Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/"
+      },
+      {
+        "label": "DOC Great Walks bookings",
+        "url": "https://www.doc.govt.nz/great-walks"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 1385139
+    }
+  },
+  {
+    "id": "queenstown",
+    "name": "Queenstown",
+    "region": "Queenstown",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Queenstown Mall",
+      "lat": -45.0322,
+      "lon": 168.661
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "mtb",
+        "days": 2,
+        "note": "Skyline gondola-served bike park on Bob's Peak and the Coronet Peak summer bike park; the Queenstown Trail (a Great Ride) for easier riding."
+      },
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Ben Lomond, Queenstown Hill, Moke Lake loop."
+      },
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Kawarau Bridge bungy, jet boats, the gondola and luge, a day on the Glenorchy road."
+      }
+    ],
+    "recommendedMode": "mtb",
+    "days": 3,
+    "load": 2,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "So much to do.",
+    "booking": {
+      "required": false,
+      "note": "Book bungy, jet boats and gondola bike passes a day or two ahead over Christmas and New Year. Prices weren't checked for this entry."
+    },
+    "summary": "Busy lake town under the Remarkables with more lift-served mountain biking than anywhere else in the country, plus every adrenaline activity going. Use it as a base for resupply, a day or two in the bike park and Ben Lomond.",
+    "highlights": [
+      "Gondola laps in the Skyline bike park",
+      "Ben Lomond above town",
+      "The Glenorchy road and Moke Lake",
+      "Kawarau Bridge, the first commercial bungy site"
+    ],
+    "history": "Ngāi Tahu knew the lake as Whakatipu Waimāori. Gold was found in the Shotover River in 1862 and the town boomed almost overnight. AJ Hackett started commercial bungy jumping off the Kawarau Bridge in 1988.",
+    "logistics": "Traffic and parking in town are bad in summer; park out of the centre. Freedom camping is restricted around Queenstown, so use DOC campsites at Moke Lake or Twelve Mile Delta, or a holiday park. Big supermarkets and bike shops for repairs and spares.",
+    "hazards": "Traffic on the Frankton road and Kawarau Gorge. The bike park's black trails are steep and rough.",
+    "season": "Peak season over Christmas and January: busy, expensive, and campsites fill. Long evenings make after-work bike park laps possible.",
+    "links": [
+      {
+        "label": "DOC: Queenstown area",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/"
+      },
+      {
+        "label": "NZ Cycle Trail: Queenstown Trail",
+        "url": "https://www.nzcycletrail.com/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "ben-lomond",
+    "name": "Ben Lomond",
+    "region": "Queenstown",
+    "island": "south",
+    "shape": "outback",
+    "start": {
+      "name": "Tiki Trail, bottom of the Skyline Gondola, Brecon Street",
+      "lat": -45.0339,
+      "lon": 168.6561
+    },
+    "distanceKm": 14,
+    "climbM": 1438,
+    "highPointM": 1748,
+    "modes": [
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "6 to 8 hours return from town via the Tiki Trail."
+      },
+      {
+        "mode": "run",
+        "days": 1,
+        "note": "Classic Queenstown hill run: Tiki Trail, saddle, summit and back."
+      },
+      {
+        "mode": "hike",
+        "days": 1,
+        "note": "Shorter: gondola up, 7 km return from the top station to the saddle (1326 m) in 3 to 4 hours."
+      }
+    ],
+    "recommendedMode": "run",
+    "days": 1,
+    "load": 3,
+    "bucket": 4,
+    "source": "suggested",
+    "booking": {
+      "required": false,
+      "note": "No booking. A gondola ticket only if you use it."
+    },
+    "summary": "Straight up from Queenstown town centre to the 1748 m summit above Lake Wakatipu, with the Remarkables opposite and Mt Aspiring in the distance. Over 1,400 m of climb from your doorstep.",
+    "highlights": [
+      "Summit views over Lake Wakatipu and the Remarkables",
+      "Ben Lomond saddle and the ridge to the summit",
+      "Tiki Trail through the forest above town"
+    ],
+    "history": "Named by Scottish settlers after the mountain above Loch Lomond. The town below grew from the 1862 gold rush.",
+    "logistics": "Start at the gondola base on Brecon Street. DOC gives 14 km return and 1,438 m of climb from town. No water after the gondola top station; carry it. Toilet 100 m before the saddle with no water or paper. You can ride the gondola down at the end.",
+    "hazards": "Steep drop-offs between the saddle and summit. Downhill bike trails cross the walking track on the lower slopes, look both ways. Fast weather changes and hypothermia even in summer. Year-round fire ban.",
+    "season": "Hot on the exposed upper slopes on summer afternoons, start early. Snow is usually gone by summer but can fall any month.",
+    "links": [
+      {
+        "label": "DOC: Ben Lomond Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/ben-lomond-track/"
+      }
+    ],
+    "track": {
+      "type": "osm-relation",
+      "id": 6059845
+    }
+  },
+  {
+    "id": "cardrona-quad-bikes",
+    "name": "Cardrona Valley quad bikes",
+    "region": "Wānaka",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "The Cardrona, 2125 Cardrona Valley Road",
+      "lat": -44.8625,
+      "lon": 169.0216
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "other",
+        "days": 1,
+        "note": "Guided 2 hour quad bike tour up onto the Pisa Range on 4x4 farm tracks, one rider per quad."
+      },
+      {
+        "mode": "drive",
+        "days": 1,
+        "note": "Off Road Adventures near Queenstown does guided and self-drive 4x4 buggy tours if it's the buggy you want."
+      }
+    ],
+    "recommendedMode": "other",
+    "days": 1,
+    "load": 1,
+    "bucket": 2,
+    "source": "friend",
+    "recommendedBy": "Always wanted to do the off-road buggies at Cardrona, check it out.",
+    "booking": {
+      "required": true,
+      "note": "Book ahead: $273 to $349 per person depending on date (Dec 2026 listings). Minimum age 16 to ride. Needs at least 2 people, single bookings are wait-listed until someone else books. No pick-up, and they won't wait if you're late."
+    },
+    "summary": "What's at Cardrona is a quad bike tour, not buggies: two hours on 350cc 4x4 quads up farm tracks through a sheep, cattle and deer station to a viewpoint over the valley. The 6-seat buggy there is for passengers. For actual buggies, look at Off Road Adventures in Queenstown.",
+    "highlights": [
+      "Views over the Cardrona Valley and Mt Cardrona",
+      "Old gold-rush sites on the station",
+      "Driving the quad yourself on steep farm tracks"
+    ],
+    "history": "Cardrona was a gold-rush town from the 1860s; the Cardrona Hotel dates from 1863. The tours run on a working high country station.",
+    "logistics": "On the Cardrona Valley Road (the Crown Range road) between Wānaka and Queenstown: 25 min from Wānaka, 45 min from Queenstown. Runs every day all year. Dress for the weather, they ride whatever the weather does.",
+    "hazards": "Quads roll on steep ground; follow the guide's line. Solo travel is the practical snag, because of the 2-person minimum.",
+    "season": "Runs in summer; dusty and hot rather than snowy. Busier over the school holidays (late Dec to early Feb).",
+    "links": [
+      {
+        "label": "The Cardrona Mountain Quad Bike Experience (Bookme)",
+        "url": "https://www.bookme.co.nz/things-to-do/queenstown/activity/the-cardrona-mountain-quad-bike-experience/2319"
+      },
+      {
+        "label": "Off Road Adventures (Queenstown buggies)",
+        "url": "https://www.newzealand.com/in/plan/business/off-road-expeditions/"
+      }
+    ],
+    "track": null
+  },
+  {
+    "id": "the-catlins",
+    "name": "The Catlins",
+    "region": "Catlins",
+    "island": "south",
+    "shape": "point",
+    "start": {
+      "name": "Owaka",
+      "lat": -46.4507,
+      "lon": 169.6595
+    },
+    "distanceKm": null,
+    "climbM": null,
+    "highPointM": null,
+    "modes": [
+      {
+        "mode": "drive",
+        "days": 2,
+        "note": "The Southern Scenic Route between Balclutha and Invercargill, with short walks at each stop."
+      },
+      {
+        "mode": "hike",
+        "days": 2,
+        "note": "All short walks: Nugget Point 10 to 20 min return, Purakaunui Falls 10 min each way, McLean Falls about 40 min return, Curio Bay at low tide."
+      },
+      {
+        "mode": "bikepack",
+        "days": 3,
+        "note": "Rideable on quiet roads, with gravel side roads to the falls; wind is the issue."
+      }
+    ],
+    "recommendedMode": "drive",
+    "days": 2,
+    "load": 1,
+    "bucket": 3,
+    "source": "friend",
+    "recommendedBy": "Heard great things.",
+    "booking": {
+      "required": false,
+      "note": "Nothing to book. DOC campsites and holiday parks are first come, first served; busy over New Year."
+    },
+    "summary": "Wild, empty south-east corner of the South Island: rainforest down to the beach, waterfalls, sea lions on the sand and yellow-eyed penguins coming ashore at dusk. Two slow days on the way between Dunedin and Invercargill.",
+    "highlights": [
+      "Nugget Point/Tokatā lighthouse and the rocks off the point",
+      "Yellow-eyed penguins (hoiho) from the Roaring Bay hide in late afternoon",
+      "Purakaunui Falls and McLean Falls",
+      "Curio Bay's 180 million year old fossil forest at low tide",
+      "Hector's dolphins in Porpoise Bay"
+    ],
+    "history": "Named after Edward Cattlin, a whaler who bought land here from Ngāi Tahu chiefs in 1840. Whaling stations, then sawmilling of the podocarp forest and a branch railway, came and went; much of the forest that's left is now in the Catlins Conservation Park. The Nugget Point lighthouse was built in 1870.",
+    "logistics": "Owaka is the main village (shop, fuel, i-SITE). Nugget Point car park is at the end of a gravel road; the Roaring Bay hide has its own car park just before. Purakaunui Falls car park is on Purakaunui Falls Road. Curio Bay has a campground and a heritage centre. Stay well back from penguins and sea lions (use the hide for penguins). Freedom camping is limited in the Clutha and Southland districts; use the CamperMate app.",
+    "hazards": "Sea lions on beaches can charge. Rough surf and rips. Curio Bay's fossil forest and Cathedral Caves are tide dependent. Gravel side roads.",
+    "season": "Summer is the mild season but it's still often windy and wet. Penguins come ashore in late afternoon and evening; don't block their path up the beach. Busy with NZ holidaymakers over New Year.",
+    "links": [
+      {
+        "label": "DOC: Catlins coastal area",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/"
+      },
+      {
+        "label": "DOC: Curio Bay penguin walk",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/curio-bay-porpoise-bay/things-to-do/penguin-walk/"
+      }
+    ],
+    "track": null
+  }
+]

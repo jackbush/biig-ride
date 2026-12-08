@@ -1,14 +1,28 @@
 {
-  "name": "bikepacking-tour",
+  "name": "nz-planner",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "data": "node scripts/build-data.mjs",
+    "fetch:map": "pmtiles extract https://build.protomaps.com/20261207.pmtiles public/map/nz.pmtiles --bbox=166.2,-47.4,178.7,-34.3 --maxzoom=13 && node scripts/fetch-terrain.mjs",
+    "check": "tsc --noEmit"
   },
   "dependencies": {
-    "@astrojs/mdx": "^5.0.2",
-    "astro": "^6.0.8"
+    "@fontsource-variable/overpass": "^5.3.1",
+    "@protomaps/basemaps": "^5.7.2",
+    "astro": "^6.0.8",
+    "lucide-static": "^1.89.0",
+    "maplibre-gl": "^6.21.0",
+    "pmtiles": "^4.5.0",
+    "sortablejs": "^1.15.7"
+  },
+  "devDependencies": {
+    "@types/pngjs": "^6.0.5",
+    "@types/sortablejs": "^1.15.9",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.9.3"
   }
 }

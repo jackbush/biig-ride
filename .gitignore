@@ -4,3 +4,7 @@ node_modules
 .env
 .env.*
 .DS_Store
+# offline map assets and network cache, rebuilt by `npm run fetch:map` / `npm run data`
+public/map/nz.pmtiles
+public/map/terrain/
+data/cache/

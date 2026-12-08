@@ -1,0 +1,63 @@
+[
+  {
+    "id": "xmas",
+    "name": "Christmas in Christchurch",
+    "kind": "anchor",
+    "date": "2026-12-25",
+    "days": 1,
+    "fixed": true,
+    "place": {
+      "name": "Christchurch",
+      "lat": -43.5321,
+      "lon": 172.6362
+    },
+    "note": "Pick up the 4x4 after Christmas. Boxing Day is day one of the trip."
+  },
+  {
+    "id": "ferry",
+    "name": "Cook Strait ferry",
+    "kind": "anchor",
+    "date": "",
+    "days": 1,
+    "fixed": false,
+    "place": {
+      "name": "Picton ferry terminal",
+      "lat": -41.2884,
+      "lon": 174.0058
+    },
+    "end": {
+      "name": "Wellington ferry terminal",
+      "lat": -41.2799,
+      "lon": 174.7826
+    },
+    "note": "Car ferry, Picton to Wellington, about 3.5 hours on Interislander or 3 to 3.5 on Bluebridge. A 4x4 plus driver was around $170 to $250 one way on both, but prices move with demand. Check in 60 minutes before. Summer vehicle space goes weeks ahead, so book as soon as the date's set."
+  },
+  {
+    "id": "mt-maunganui",
+    "name": "Mt Maunganui, see a friend",
+    "kind": "anchor",
+    "date": "",
+    "days": 2,
+    "fixed": false,
+    "place": {
+      "name": "Mount Maunganui",
+      "lat": -37.6386,
+      "lon": 176.1861
+    },
+    "note": "Flexible. Any time on the North Island stretch."
+  },
+  {
+    "id": "calh",
+    "name": "Camp A Low Hum",
+    "kind": "anchor",
+    "date": "2027-02-26",
+    "days": 3,
+    "fixed": true,
+    "place": {
+      "name": "Camp Wainui, Wainuiomata",
+      "lat": -41.2985,
+      "lon": 174.9605
+    },
+    "note": "Second weekend, Fri 26 to Sun 28 Feb 2027. The first weekend (19 to 21 Feb) sold out early, so check the ticket is for this one. Camp Wainui is on Coast Road, south of Wainuiomata; the pin is approximate."
+  }
+]
